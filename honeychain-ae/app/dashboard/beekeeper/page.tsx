@@ -25,6 +25,7 @@ export default function BeekeeperDashboard() {
       const { data } = await supabase.from('honey_lots')
         .select('*')
         .eq('apiary_id', verifiedName)
+        .eq('archived', false)
         .order('created_at', { ascending: false });
       if (data) setHistory(data);
     }
@@ -59,11 +60,16 @@ export default function BeekeeperDashboard() {
     setIsLogging(false);
   };
 
-  const handleClearLogs = async () => {
-    if(!confirm("Clear all completed and dropped logs?")) return;
-    await supabase.from('honey_lots').delete().in('status', ['sold_to_processor', 'dropped']);
+    const handleClearLogs = async () => {
+    if (!confirm("Archive completed and dropped logs from your view?")) return;
+    await supabase
+      .from('honey_lots')
+      .update({ archived: true })
+      .eq('apiary_id', apiaryId)
+      .in('status', ['sold_to_processor', 'dropped']);
     fetchHistory();
   };
+
 
   const downloadBeekeeperReceipt = (lot: any) => {
     const html = `

@@ -1,0 +1,4421 @@
+This file is a merged representation of a subset of the codebase, containing files not matching ignore patterns, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of a subset of the repository's contents that is considered the most important context.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching these patterns are excluded: venv/**, **/venv/**, .next/**, **/__pycache__/**, *.pt, *.h5, *.onnx, *.wav, *.mp3, *.jpg, *.png, *.pdf
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+honeychain-ae/
+  app/
+    api/
+      analyze/
+        route.ts
+    dashboard/
+      beekeeper/
+        page.tsx
+      buyer/
+        page.tsx
+      consumer/
+        page.tsx
+      fpo/
+        page.tsx
+      government/
+        page.tsx
+    login/
+      page.tsx
+    verify/
+      page.tsx
+    globals.css
+    layout.tsx
+    page.tsx
+  components/
+    DashboardShell.tsx
+    logo.tsx
+  lib/
+    auth.ts
+    supabaseClient.ts
+    supabaseServer.ts
+  public/
+    logo.svg
+    manifest.json
+  supabase/
+    schema.sql
+  .gitignore
+  global.d.ts
+  middleware.ts
+  next-env.d.ts
+  next.config.js
+  package.json
+  postcss.config.js
+  README.md
+  tailwind.config.ts
+  tsconfig.json
+lib/
+  auth.ts
+  supabaseClient.ts
+  supabaseServer.ts
+mobile-app/
+  .claude/
+    settings.json
+  .git/
+    hooks/
+      applypatch-msg.sample
+      commit-msg.sample
+      fsmonitor-watchman.sample
+      post-update.sample
+      pre-applypatch.sample
+      pre-commit.sample
+      pre-merge-commit.sample
+      pre-push.sample
+      pre-rebase.sample
+      pre-receive.sample
+      prepare-commit-msg.sample
+      push-to-checkout.sample
+      sendemail-validate.sample
+      update.sample
+    info/
+      exclude
+    logs/
+      refs/
+        heads/
+          master
+      HEAD
+    objects/
+      03/
+        29d0c93c3a2f575e4d87faeea9b6029d400ef1
+        d6f6b6c6727954aec1d8206222769afd178d8d
+      0c/
+        995da6071c4835b897cb1f7183482a55599911
+      0e/
+        6bc801ce6b38319ab05d7516a52d659ac17b98
+        6c1b9532547c4049bf8db3d444244a23fd0599
+      17/
+        6e6a5a759d0caef81821729f349bfd7b88babb
+      19/
+        1615223f6b3b8c95075acb6cfa07af65451c7e
+      1d/
+        6e981ef6c4ea336e6fe8f3fbce9487221a075c
+      30/
+        b20e3b5f0f470947ba9480d90587ba07c137b4
+      3a/
+        9e5016dca4804f37ba410ba49e70055e1ccad2
+      40/
+        8bd746615785760b09e6f23fa8378d3e614331
+      43/
+        c994c2d3617f947bcb5adf1933e21dabe46bb5
+      49/
+        fb91de76dda6f3e7d8e46ff5a26a702ca2b4a0
+      5f/
+        fefc5bb57a3d7b39ec6ff4e96979226522cc49
+      71/
+        65a53c7475d846df195bc570482459d61bad67
+      75/
+        b4b8fa383cacfbe136567466f9d70e6a219b13
+      77/
+        484ebdbca253297baea4a7d416233aa47a45c0
+      97/
+        283af2ede711d31984158045b64f466b556b86
+      b9/
+        567f6052d70ca2c9035e33667fded3cc4ed71f
+      d9/
+        14c328fe1d7c235283f985f1679a330b40b565
+      ef/
+        814220be7bff5d4977b9f3da43aebdc5057307
+    refs/
+      heads/
+        master
+    COMMIT_EDITMSG
+    config
+    description
+    HEAD
+    index
+  assets/
+    android-icon-background.png
+    android-icon-foreground.png
+    android-icon-monochrome.png
+    favicon.png
+    icon.png
+    splash-icon.png
+  .gitignore
+  AGENTS.md
+  app.json
+  App.tsx
+  CLAUDE.md
+  index.ts
+  LICENSE
+  package.json
+  tsconfig.json
+supabase/
+  schema.sql
+.gitignore
+middleware.ts
+next-env.d.ts
+next.config.js
+package.json
+postcss.config.js
+README.md
+tailwind.config.ts
+tsconfig.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="mobile-app/.claude/settings.json">
+{
+  "enabledPlugins": {
+    "expo@claude-plugins-official": true
+  }
+}
+</file>
+
+<file path="mobile-app/.git/hooks/applypatch-msg.sample">
+#!/bin/sh
+#
+# An example hook script to check the commit log message taken by
+# applypatch from an e-mail message.
+#
+# The hook should exit with non-zero status after issuing an
+# appropriate message if it wants to stop the commit.  The hook is
+# allowed to edit the commit message file.
+#
+# To enable this hook, rename this file to "applypatch-msg".
+
+. git-sh-setup
+commitmsg="$(git rev-parse --git-path hooks/commit-msg)"
+test -x "$commitmsg" && exec "$commitmsg" ${1+"$@"}
+:
+</file>
+
+<file path="mobile-app/.git/hooks/commit-msg.sample">
+#!/bin/sh
+#
+# An example hook script to check the commit log message.
+# Called by "git commit" with one argument, the name of the file
+# that has the commit message.  The hook should exit with non-zero
+# status after issuing an appropriate message if it wants to stop the
+# commit.  The hook is allowed to edit the commit message file.
+#
+# To enable this hook, rename this file to "commit-msg".
+
+# Uncomment the below to add a Signed-off-by line to the message.
+# Doing this in a hook is a bad idea in general, but the prepare-commit-msg
+# hook is more suited to it.
+#
+# SOB=$(git var GIT_AUTHOR_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
+# grep -qs "^$SOB" "$1" || echo "$SOB" >> "$1"
+
+# This example catches duplicate Signed-off-by lines and messages that
+# would confuse 'git am'.
+
+ret=0
+
+test "" = "$(grep '^Signed-off-by: ' "$1" |
+	 sort | uniq -c | sed -e '/^[ 	]*1[ 	]/d')" || {
+	echo >&2 Duplicate Signed-off-by lines.
+	ret=1
+}
+
+comment_re="$(
+	{
+		git config --get-regexp "^core\.comment(char|string)\$" ||
+			echo '#'
+	} | sed -n -e '
+		${
+			s/^[^ ]* //
+			s|[][*./\]|\\&|g
+			s/^auto$/[#;@!$%^&|:]/
+			p
+		}'
+)"
+scissors_line="^${comment_re} -\{8,\} >8 -\{8,\}\$"
+comment_line="^${comment_re}.*"
+blank_line='^[ 	]*$'
+# Disallow lines starting with "diff -" or "Index: " in the body of the
+# message. Stop looking if we see a scissors line.
+line="$(sed -n -e "
+	# Skip comments and blank lines at the start of the file.
+	/${scissors_line}/q
+	/${comment_line}/d
+	/${blank_line}/d
+	# The first paragraph will become the subject header so
+	# does not need to be checked.
+	: subject
+	n
+	/${scissors_line}/q
+	/${blank_line}/!b subject
+	# Check the body of the message for problematic
+	# prefixes.
+	: body
+	n
+	/${scissors_line}/q
+	/${comment_line}/b body
+	/^diff -/{p;q;}
+	/^Index: /{p;q;}
+	b body
+	" "$1")"
+if test -n "$line"
+then
+	echo >&2 "Message contains a diff that will confuse 'git am'."
+	echo >&2 "To fix this indent the diff."
+	ret=1
+fi
+
+exit $ret
+</file>
+
+<file path="mobile-app/.git/hooks/fsmonitor-watchman.sample">
+#!/usr/bin/perl
+
+use strict;
+use warnings;
+use IPC::Open2;
+
+# An example hook script to integrate Watchman
+# (https://facebook.github.io/watchman/) with git to speed up detecting
+# new and modified files.
+#
+# The hook is passed a version (currently 2) and last update token
+# formatted as a string and outputs to stdout a new update token and
+# all files that have been modified since the update token. Paths must
+# be relative to the root of the working tree and separated by a single NUL.
+#
+# To enable this hook, rename this file to "query-watchman" and set
+# 'git config core.fsmonitor .git/hooks/query-watchman'
+#
+my ($version, $last_update_token) = @ARGV;
+
+# Uncomment for debugging
+# print STDERR "$0 $version $last_update_token\n";
+
+# Check the hook interface version
+if ($version ne 2) {
+	die "Unsupported query-fsmonitor hook version '$version'.\n" .
+	    "Falling back to scanning...\n";
+}
+
+my $git_work_tree = get_working_dir();
+
+my $json_pkg;
+eval {
+	require JSON::XS;
+	$json_pkg = "JSON::XS";
+	1;
+} or do {
+	require JSON::PP;
+	$json_pkg = "JSON::PP";
+};
+
+launch_watchman();
+
+sub launch_watchman {
+	my $o = watchman_query();
+	if (is_work_tree_watched($o)) {
+		output_result($o->{clock}, @{$o->{files}});
+	}
+}
+
+sub output_result {
+	my ($clockid, @files) = @_;
+
+	# Uncomment for debugging watchman output
+	# open (my $fh, ">", ".git/watchman-output.out");
+	# binmode $fh, ":utf8";
+	# print $fh "$clockid\n@files\n";
+	# close $fh;
+
+	binmode STDOUT, ":utf8";
+	print $clockid;
+	print "\0";
+	local $, = "\0";
+	print @files;
+}
+
+sub watchman_clock {
+	my $response = qx/watchman clock "$git_work_tree"/;
+	die "Failed to get clock id on '$git_work_tree'.\n" .
+		"Falling back to scanning...\n" if $? != 0;
+
+	return $json_pkg->new->utf8->decode($response);
+}
+
+sub watchman_query {
+	my $pid = open2(\*CHLD_OUT, \*CHLD_IN, 'watchman -j --no-pretty')
+	or die "open2() failed: $!\n" .
+	"Falling back to scanning...\n";
+
+	# In the query expression below we're asking for names of files that
+	# changed since $last_update_token but not from the .git folder.
+	#
+	# To accomplish this, we're using the "since" generator to use the
+	# recency index to select candidate nodes and "fields" to limit the
+	# output to file names only. Then we're using the "expression" term to
+	# further constrain the results.
+	my $last_update_line = "";
+	if (substr($last_update_token, 0, 1) eq "c") {
+		$last_update_token = "\"$last_update_token\"";
+		$last_update_line = qq[\n"since": $last_update_token,];
+	}
+	my $query = <<"	END";
+		["query", "$git_work_tree", {$last_update_line
+			"fields": ["name"],
+			"expression": ["not", ["dirname", ".git"]]
+		}]
+	END
+
+	# Uncomment for debugging the watchman query
+	# open (my $fh, ">", ".git/watchman-query.json");
+	# print $fh $query;
+	# close $fh;
+
+	print CHLD_IN $query;
+	close CHLD_IN;
+	my $response = do {local $/; <CHLD_OUT>};
+
+	# Uncomment for debugging the watch response
+	# open ($fh, ">", ".git/watchman-response.json");
+	# print $fh $response;
+	# close $fh;
+
+	die "Watchman: command returned no output.\n" .
+	"Falling back to scanning...\n" if $response eq "";
+	die "Watchman: command returned invalid output: $response\n" .
+	"Falling back to scanning...\n" unless $response =~ /^\{/;
+
+	return $json_pkg->new->utf8->decode($response);
+}
+
+sub is_work_tree_watched {
+	my ($output) = @_;
+	my $error = $output->{error};
+	if ($error and $error =~ m/unable to resolve root .* directory (.*) is not watched/) {
+		my $response = qx/watchman watch "$git_work_tree"/;
+		die "Failed to make watchman watch '$git_work_tree'.\n" .
+		    "Falling back to scanning...\n" if $? != 0;
+		$output = $json_pkg->new->utf8->decode($response);
+		$error = $output->{error};
+		die "Watchman: $error.\n" .
+		"Falling back to scanning...\n" if $error;
+
+		# Uncomment for debugging watchman output
+		# open (my $fh, ">", ".git/watchman-output.out");
+		# close $fh;
+
+		# Watchman will always return all files on the first query so
+		# return the fast "everything is dirty" flag to git and do the
+		# Watchman query just to get it over with now so we won't pay
+		# the cost in git to look up each individual file.
+		my $o = watchman_clock();
+		$error = $o->{error};
+
+		die "Watchman: $error.\n" .
+		"Falling back to scanning...\n" if $error;
+
+		output_result($o->{clock}, ("/"));
+		return 0;
+	}
+
+	die "Watchman: $error.\n" .
+	"Falling back to scanning...\n" if $error;
+
+	return 1;
+}
+
+sub get_working_dir {
+	my $working_dir;
+	if ($^O =~ 'msys' || $^O =~ 'cygwin') {
+		$working_dir = Win32::GetCwd();
+		$working_dir =~ tr/\\/\//;
+	} else {
+		require Cwd;
+		$working_dir = Cwd::cwd();
+	}
+
+	return $working_dir;
+}
+</file>
+
+<file path="mobile-app/.git/hooks/post-update.sample">
+#!/bin/sh
+#
+# An example hook script to prepare a packed repository for use over
+# dumb transports.
+#
+# To enable this hook, rename this file to "post-update".
+
+exec git update-server-info
+</file>
+
+<file path="mobile-app/.git/hooks/pre-applypatch.sample">
+#!/bin/sh
+#
+# An example hook script to verify what is about to be committed
+# by applypatch from an e-mail message.
+#
+# The hook should exit with non-zero status after issuing an
+# appropriate message if it wants to stop the commit.
+#
+# To enable this hook, rename this file to "pre-applypatch".
+
+. git-sh-setup
+precommit="$(git rev-parse --git-path hooks/pre-commit)"
+test -x "$precommit" && exec "$precommit" ${1+"$@"}
+:
+</file>
+
+<file path="mobile-app/.git/hooks/pre-commit.sample">
+#!/bin/sh
+#
+# An example hook script to verify what is about to be committed.
+# Called by "git commit" with no arguments.  The hook should
+# exit with non-zero status after issuing an appropriate message if
+# it wants to stop the commit.
+#
+# To enable this hook, rename this file to "pre-commit".
+
+if git rev-parse --verify HEAD >/dev/null 2>&1
+then
+	against=HEAD
+else
+	# Initial commit: diff against an empty tree object
+	against=$(git hash-object -t tree /dev/null)
+fi
+
+# If you want to allow non-ASCII filenames set this variable to true.
+allownonascii=$(git config --type=bool hooks.allownonascii)
+
+# Redirect output to stderr.
+exec 1>&2
+
+# Cross platform projects tend to avoid non-ASCII filenames; prevent
+# them from being added to the repository. We exploit the fact that the
+# printable range starts at the space character and ends with tilde.
+if [ "$allownonascii" != "true" ] &&
+	# Note that the use of brackets around a tr range is ok here, (it's
+	# even required, for portability to Solaris 10's /usr/bin/tr), since
+	# the square bracket bytes happen to fall in the designated range.
+	test $(git diff-index --cached --name-only --diff-filter=A -z $against |
+	  LC_ALL=C tr -d '[ -~]\0' | wc -c) != 0
+then
+	cat <<\EOF
+Error: Attempt to add a non-ASCII file name.
+
+This can cause problems if you want to work with people on other platforms.
+
+To be portable it is advisable to rename the file.
+
+If you know what you are doing you can disable this check using:
+
+  git config hooks.allownonascii true
+EOF
+	exit 1
+fi
+
+# If there are whitespace errors, print the offending file names and fail.
+exec git diff-index --check --cached $against --
+</file>
+
+<file path="mobile-app/.git/hooks/pre-merge-commit.sample">
+#!/bin/sh
+#
+# An example hook script to verify what is about to be committed.
+# Called by "git merge" with no arguments.  The hook should
+# exit with non-zero status after issuing an appropriate message to
+# stderr if it wants to stop the merge commit.
+#
+# To enable this hook, rename this file to "pre-merge-commit".
+
+. git-sh-setup
+test -x "$GIT_DIR/hooks/pre-commit" &&
+        exec "$GIT_DIR/hooks/pre-commit"
+:
+</file>
+
+<file path="mobile-app/.git/hooks/pre-push.sample">
+#!/bin/sh
+
+# An example hook script to verify what is about to be pushed.  Called by "git
+# push" after it has checked the remote status, but before anything has been
+# pushed.  If this script exits with a non-zero status nothing will be pushed.
+#
+# This hook is called with the following parameters:
+#
+# $1 -- Name of the remote to which the push is being done
+# $2 -- URL to which the push is being done
+#
+# If pushing without using a named remote those arguments will be equal.
+#
+# Information about the commits which are being pushed is supplied as lines to
+# the standard input in the form:
+#
+#   <local ref> <local oid> <remote ref> <remote oid>
+#
+# This sample shows how to prevent push of commits where the log message starts
+# with "WIP" (work in progress).
+
+remote="$1"
+url="$2"
+
+zero=$(git hash-object --stdin </dev/null | tr '[0-9a-f]' '0')
+
+while read local_ref local_oid remote_ref remote_oid
+do
+	if test "$local_oid" = "$zero"
+	then
+		# Handle delete
+		:
+	else
+		if test "$remote_oid" = "$zero"
+		then
+			# New branch, examine all commits
+			range="$local_oid"
+		else
+			# Update to existing branch, examine new commits
+			range="$remote_oid..$local_oid"
+		fi
+
+		# Check for WIP commit
+		commit=$(git rev-list -n 1 --grep '^WIP' "$range")
+		if test -n "$commit"
+		then
+			echo >&2 "Found WIP commit in $local_ref, not pushing"
+			exit 1
+		fi
+	fi
+done
+
+exit 0
+</file>
+
+<file path="mobile-app/.git/hooks/pre-rebase.sample">
+#!/bin/sh
+#
+# Copyright (c) 2006, 2008 Junio C Hamano
+#
+# The "pre-rebase" hook is run just before "git rebase" starts doing
+# its job, and can prevent the command from running by exiting with
+# non-zero status.
+#
+# The hook is called with the following parameters:
+#
+# $1 -- the upstream the series was forked from.
+# $2 -- the branch being rebased (or empty when rebasing the current branch).
+#
+# This sample shows how to prevent topic branches that are already
+# merged to 'next' branch from getting rebased, because allowing it
+# would result in rebasing already published history.
+
+publish=next
+basebranch="$1"
+if test "$#" = 2
+then
+	topic="refs/heads/$2"
+else
+	topic=`git symbolic-ref HEAD` ||
+	exit 0 ;# we do not interrupt rebasing detached HEAD
+fi
+
+case "$topic" in
+refs/heads/??/*)
+	;;
+*)
+	exit 0 ;# we do not interrupt others.
+	;;
+esac
+
+# Now we are dealing with a topic branch being rebased
+# on top of master.  Is it OK to rebase it?
+
+# Does the topic really exist?
+git show-ref -q "$topic" || {
+	echo >&2 "No such branch $topic"
+	exit 1
+}
+
+# Is topic fully merged to master?
+not_in_master=`git rev-list --pretty=oneline ^master "$topic"`
+if test -z "$not_in_master"
+then
+	echo >&2 "$topic is fully merged to master; better remove it."
+	exit 1 ;# we could allow it, but there is no point.
+fi
+
+# Is topic ever merged to next?  If so you should not be rebasing it.
+only_next_1=`git rev-list ^master "^$topic" ${publish} | sort`
+only_next_2=`git rev-list ^master           ${publish} | sort`
+if test "$only_next_1" = "$only_next_2"
+then
+	not_in_topic=`git rev-list "^$topic" master`
+	if test -z "$not_in_topic"
+	then
+		echo >&2 "$topic is already up to date with master"
+		exit 1 ;# we could allow it, but there is no point.
+	else
+		exit 0
+	fi
+else
+	not_in_next=`git rev-list --pretty=oneline ^${publish} "$topic"`
+	/usr/bin/perl -e '
+		my $topic = $ARGV[0];
+		my $msg = "* $topic has commits already merged to public branch:\n";
+		my (%not_in_next) = map {
+			/^([0-9a-f]+) /;
+			($1 => 1);
+		} split(/\n/, $ARGV[1]);
+		for my $elem (map {
+				/^([0-9a-f]+) (.*)$/;
+				[$1 => $2];
+			} split(/\n/, $ARGV[2])) {
+			if (!exists $not_in_next{$elem->[0]}) {
+				if ($msg) {
+					print STDERR $msg;
+					undef $msg;
+				}
+				print STDERR " $elem->[1]\n";
+			}
+		}
+	' "$topic" "$not_in_next" "$not_in_master"
+	exit 1
+fi
+
+<<\DOC_END
+
+This sample hook safeguards topic branches that have been
+published from being rewound.
+
+The workflow assumed here is:
+
+ * Once a topic branch forks from "master", "master" is never
+   merged into it again (either directly or indirectly).
+
+ * Once a topic branch is fully cooked and merged into "master",
+   it is deleted.  If you need to build on top of it to correct
+   earlier mistakes, a new topic branch is created by forking at
+   the tip of the "master".  This is not strictly necessary, but
+   it makes it easier to keep your history simple.
+
+ * Whenever you need to test or publish your changes to topic
+   branches, merge them into "next" branch.
+
+The script, being an example, hardcodes the publish branch name
+to be "next", but it is trivial to make it configurable via
+$GIT_DIR/config mechanism.
+
+With this workflow, you would want to know:
+
+(1) ... if a topic branch has ever been merged to "next".  Young
+    topic branches can have stupid mistakes you would rather
+    clean up before publishing, and things that have not been
+    merged into other branches can be easily rebased without
+    affecting other people.  But once it is published, you would
+    not want to rewind it.
+
+(2) ... if a topic branch has been fully merged to "master".
+    Then you can delete it.  More importantly, you should not
+    build on top of it -- other people may already want to
+    change things related to the topic as patches against your
+    "master", so if you need further changes, it is better to
+    fork the topic (perhaps with the same name) afresh from the
+    tip of "master".
+
+Let's look at this example:
+
+		   o---o---o---o---o---o---o---o---o---o "next"
+		  /       /           /           /
+		 /   a---a---b A     /           /
+		/   /               /           /
+	       /   /   c---c---c---c B         /
+	      /   /   /             \         /
+	     /   /   /   b---b C     \       /
+	    /   /   /   /             \     /
+    ---o---o---o---o---o---o---o---o---o---o---o "master"
+
+
+A, B and C are topic branches.
+
+ * A has one fix since it was merged up to "next".
+
+ * B has finished.  It has been fully merged up to "master" and "next",
+   and is ready to be deleted.
+
+ * C has not merged to "next" at all.
+
+We would want to allow C to be rebased, refuse A, and encourage
+B to be deleted.
+
+To compute (1):
+
+	git rev-list ^master ^topic next
+	git rev-list ^master        next
+
+	if these match, topic has not merged in next at all.
+
+To compute (2):
+
+	git rev-list master..topic
+
+	if this is empty, it is fully merged to "master".
+
+DOC_END
+</file>
+
+<file path="mobile-app/.git/hooks/pre-receive.sample">
+#!/bin/sh
+#
+# An example hook script to make use of push options.
+# The example simply echoes all push options that start with 'echoback='
+# and rejects all pushes when the "reject" push option is used.
+#
+# To enable this hook, rename this file to "pre-receive".
+
+if test -n "$GIT_PUSH_OPTION_COUNT"
+then
+	i=0
+	while test "$i" -lt "$GIT_PUSH_OPTION_COUNT"
+	do
+		eval "value=\$GIT_PUSH_OPTION_$i"
+		case "$value" in
+		echoback=*)
+			echo "echo from the pre-receive-hook: ${value#*=}" >&2
+			;;
+		reject)
+			exit 1
+		esac
+		i=$((i + 1))
+	done
+fi
+</file>
+
+<file path="mobile-app/.git/hooks/prepare-commit-msg.sample">
+#!/bin/sh
+#
+# An example hook script to prepare the commit log message.
+# Called by "git commit" with the name of the file that has the
+# commit message, followed by the description of the commit
+# message's source.  The hook's purpose is to edit the commit
+# message file.  If the hook fails with a non-zero status,
+# the commit is aborted.
+#
+# To enable this hook, rename this file to "prepare-commit-msg".
+
+# This hook includes three examples. The first one removes the
+# "# Please enter the commit message..." help message.
+#
+# The second includes the output of "git diff --name-status -r"
+# into the message, just before the "git status" output.  It is
+# commented because it doesn't cope with --amend or with squashed
+# commits.
+#
+# The third example adds a Signed-off-by line to the message, that can
+# still be edited.  This is rarely a good idea.
+
+COMMIT_MSG_FILE=$1
+COMMIT_SOURCE=$2
+SHA1=$3
+
+/usr/bin/perl -i.bak -ne 'print unless(m/^. Please enter the commit message/..m/^#$/)' "$COMMIT_MSG_FILE"
+
+# case "$COMMIT_SOURCE,$SHA1" in
+#  ,|template,)
+#    /usr/bin/perl -i.bak -pe '
+#       print "\n" . `git diff --cached --name-status -r`
+# 	 if /^#/ && $first++ == 0' "$COMMIT_MSG_FILE" ;;
+#  *) ;;
+# esac
+
+# SOB=$(git var GIT_COMMITTER_IDENT | sed -n 's/^\(.*>\).*$/Signed-off-by: \1/p')
+# git interpret-trailers --in-place --trailer "$SOB" "$COMMIT_MSG_FILE"
+# if test -z "$COMMIT_SOURCE"
+# then
+#   /usr/bin/perl -i.bak -pe 'print "\n" if !$first_line++' "$COMMIT_MSG_FILE"
+# fi
+</file>
+
+<file path="mobile-app/.git/hooks/push-to-checkout.sample">
+#!/bin/sh
+
+# An example hook script to update a checked-out tree on a git push.
+#
+# This hook is invoked by git-receive-pack(1) when it reacts to git
+# push and updates reference(s) in its repository, and when the push
+# tries to update the branch that is currently checked out and the
+# receive.denyCurrentBranch configuration variable is set to
+# updateInstead.
+#
+# By default, such a push is refused if the working tree and the index
+# of the remote repository has any difference from the currently
+# checked out commit; when both the working tree and the index match
+# the current commit, they are updated to match the newly pushed tip
+# of the branch. This hook is to be used to override the default
+# behaviour; however the code below reimplements the default behaviour
+# as a starting point for convenient modification.
+#
+# The hook receives the commit with which the tip of the current
+# branch is going to be updated:
+commit=$1
+
+# It can exit with a non-zero status to refuse the push (when it does
+# so, it must not modify the index or the working tree).
+die () {
+	echo >&2 "$*"
+	exit 1
+}
+
+# Or it can make any necessary changes to the working tree and to the
+# index to bring them to the desired state when the tip of the current
+# branch is updated to the new commit, and exit with a zero status.
+#
+# For example, the hook can simply run git read-tree -u -m HEAD "$1"
+# in order to emulate git fetch that is run in the reverse direction
+# with git push, as the two-tree form of git read-tree -u -m is
+# essentially the same as git switch or git checkout that switches
+# branches while keeping the local changes in the working tree that do
+# not interfere with the difference between the branches.
+
+# The below is a more-or-less exact translation to shell of the C code
+# for the default behaviour for git's push-to-checkout hook defined in
+# the push_to_deploy() function in builtin/receive-pack.c.
+#
+# Note that the hook will be executed from the repository directory,
+# not from the working tree, so if you want to perform operations on
+# the working tree, you will have to adapt your code accordingly, e.g.
+# by adding "cd .." or using relative paths.
+
+if ! git update-index -q --ignore-submodules --refresh
+then
+	die "Up-to-date check failed"
+fi
+
+if ! git diff-files --quiet --ignore-submodules --
+then
+	die "Working directory has unstaged changes"
+fi
+
+# This is a rough translation of:
+#
+#   head_has_history() ? "HEAD" : EMPTY_TREE_SHA1_HEX
+if git cat-file -e HEAD 2>/dev/null
+then
+	head=HEAD
+else
+	head=$(git hash-object -t tree --stdin </dev/null)
+fi
+
+if ! git diff-index --quiet --cached --ignore-submodules $head --
+then
+	die "Working directory has staged changes"
+fi
+
+if ! git read-tree -u -m "$commit"
+then
+	die "Could not update working tree to new HEAD"
+fi
+</file>
+
+<file path="mobile-app/.git/hooks/sendemail-validate.sample">
+#!/bin/sh
+
+# An example hook script to validate a patch (and/or patch series) before
+# sending it via email.
+#
+# The hook should exit with non-zero status after issuing an appropriate
+# message if it wants to prevent the email(s) from being sent.
+#
+# To enable this hook, rename this file to "sendemail-validate".
+#
+# By default, it will only check that the patch(es) can be applied on top of
+# the default upstream branch without conflicts in a secondary worktree. After
+# validation (successful or not) of the last patch of a series, the worktree
+# will be deleted.
+#
+# The following config variables can be set to change the default remote and
+# remote ref that are used to apply the patches against:
+#
+#   sendemail.validateRemote (default: origin)
+#   sendemail.validateRemoteRef (default: HEAD)
+#
+# Replace the TODO placeholders with appropriate checks according to your
+# needs.
+
+validate_cover_letter () {
+	file="$1"
+	# TODO: Replace with appropriate checks (e.g. spell checking).
+	true
+}
+
+validate_patch () {
+	file="$1"
+	# Ensure that the patch applies without conflicts.
+	git am -3 "$file" || return
+	# TODO: Replace with appropriate checks for this patch
+	# (e.g. checkpatch.pl).
+	true
+}
+
+validate_series () {
+	# TODO: Replace with appropriate checks for the whole series
+	# (e.g. quick build, coding style checks, etc.).
+	true
+}
+
+# main -------------------------------------------------------------------------
+
+if test "$GIT_SENDEMAIL_FILE_COUNTER" = 1
+then
+	remote=$(git config --default origin --get sendemail.validateRemote) &&
+	ref=$(git config --default HEAD --get sendemail.validateRemoteRef) &&
+	worktree=$(mktemp --tmpdir -d sendemail-validate.XXXXXXX) &&
+	git worktree add -fd --checkout "$worktree" "refs/remotes/$remote/$ref" &&
+	git config --replace-all sendemail.validateWorktree "$worktree"
+else
+	worktree=$(git config --get sendemail.validateWorktree)
+fi || {
+	echo "sendemail-validate: error: failed to prepare worktree" >&2
+	exit 1
+}
+
+unset GIT_DIR GIT_WORK_TREE
+cd "$worktree" &&
+
+if grep -q "^diff --git " "$1"
+then
+	validate_patch "$1"
+else
+	validate_cover_letter "$1"
+fi &&
+
+if test "$GIT_SENDEMAIL_FILE_COUNTER" = "$GIT_SENDEMAIL_FILE_TOTAL"
+then
+	git config --unset-all sendemail.validateWorktree &&
+	trap 'git worktree remove -ff "$worktree"' EXIT &&
+	validate_series
+fi
+</file>
+
+<file path="mobile-app/.git/hooks/update.sample">
+#!/bin/sh
+#
+# An example hook script to block unannotated tags from entering.
+# Called by "git receive-pack" with arguments: refname sha1-old sha1-new
+#
+# To enable this hook, rename this file to "update".
+#
+# Config
+# ------
+# hooks.allowunannotated
+#   This boolean sets whether unannotated tags will be allowed into the
+#   repository.  By default they won't be.
+# hooks.allowdeletetag
+#   This boolean sets whether deleting tags will be allowed in the
+#   repository.  By default they won't be.
+# hooks.allowmodifytag
+#   This boolean sets whether a tag may be modified after creation. By default
+#   it won't be.
+# hooks.allowdeletebranch
+#   This boolean sets whether deleting branches will be allowed in the
+#   repository.  By default they won't be.
+# hooks.denycreatebranch
+#   This boolean sets whether remotely creating branches will be denied
+#   in the repository.  By default this is allowed.
+#
+
+# --- Command line
+refname="$1"
+oldrev="$2"
+newrev="$3"
+
+# --- Safety check
+if [ -z "$GIT_DIR" ]; then
+	echo "Don't run this script from the command line." >&2
+	echo " (if you want, you could supply GIT_DIR then run" >&2
+	echo "  $0 <ref> <oldrev> <newrev>)" >&2
+	exit 1
+fi
+
+if [ -z "$refname" -o -z "$oldrev" -o -z "$newrev" ]; then
+	echo "usage: $0 <ref> <oldrev> <newrev>" >&2
+	exit 1
+fi
+
+# --- Config
+allowunannotated=$(git config --type=bool hooks.allowunannotated)
+allowdeletebranch=$(git config --type=bool hooks.allowdeletebranch)
+denycreatebranch=$(git config --type=bool hooks.denycreatebranch)
+allowdeletetag=$(git config --type=bool hooks.allowdeletetag)
+allowmodifytag=$(git config --type=bool hooks.allowmodifytag)
+
+# check for no description
+projectdesc=$(sed -e '1q' "$GIT_DIR/description")
+case "$projectdesc" in
+"Unnamed repository"* | "")
+	echo "*** Project description file hasn't been set" >&2
+	exit 1
+	;;
+esac
+
+# --- Check types
+# if $newrev is 0000...0000, it's a commit to delete a ref.
+zero=$(git hash-object --stdin </dev/null | tr '[0-9a-f]' '0')
+if [ "$newrev" = "$zero" ]; then
+	newrev_type=delete
+else
+	newrev_type=$(git cat-file -t $newrev)
+fi
+
+case "$refname","$newrev_type" in
+	refs/tags/*,commit)
+		# un-annotated tag
+		short_refname=${refname##refs/tags/}
+		if [ "$allowunannotated" != "true" ]; then
+			echo "*** The un-annotated tag, $short_refname, is not allowed in this repository" >&2
+			echo "*** Use 'git tag [ -a | -s ]' for tags you want to propagate." >&2
+			exit 1
+		fi
+		;;
+	refs/tags/*,delete)
+		# delete tag
+		if [ "$allowdeletetag" != "true" ]; then
+			echo "*** Deleting a tag is not allowed in this repository" >&2
+			exit 1
+		fi
+		;;
+	refs/tags/*,tag)
+		# annotated tag
+		if [ "$allowmodifytag" != "true" ] && git rev-parse $refname > /dev/null 2>&1
+		then
+			echo "*** Tag '$refname' already exists." >&2
+			echo "*** Modifying a tag is not allowed in this repository." >&2
+			exit 1
+		fi
+		;;
+	refs/heads/*,commit)
+		# branch
+		if [ "$oldrev" = "$zero" -a "$denycreatebranch" = "true" ]; then
+			echo "*** Creating a branch is not allowed in this repository" >&2
+			exit 1
+		fi
+		;;
+	refs/heads/*,delete)
+		# delete branch
+		if [ "$allowdeletebranch" != "true" ]; then
+			echo "*** Deleting a branch is not allowed in this repository" >&2
+			exit 1
+		fi
+		;;
+	refs/remotes/*,commit)
+		# tracking branch
+		;;
+	refs/remotes/*,delete)
+		# delete tracking branch
+		if [ "$allowdeletebranch" != "true" ]; then
+			echo "*** Deleting a tracking branch is not allowed in this repository" >&2
+			exit 1
+		fi
+		;;
+	*)
+		# Anything else (is there anything else?)
+		echo "*** Update hook: unknown type of update to ref $refname of type $newrev_type" >&2
+		exit 1
+		;;
+esac
+
+# --- Finished
+exit 0
+</file>
+
+<file path="mobile-app/.git/info/exclude">
+# git ls-files --others --exclude-from=.git/info/exclude
+# Lines that start with '#' are comments.
+# For a project mostly in C, the following would be a good set of
+# exclude patterns (uncomment them if you want to use them):
+# *.[oa]
+# *~
+</file>
+
+<file path="mobile-app/.git/logs/refs/heads/master">
+0000000000000000000000000000000000000000 191615223f6b3b8c95075acb6cfa07af65451c7e Kishore-T-U <highschoolstudent024@gmail.com> 1788597616 +0530	commit (initial): Initial commit
+</file>
+
+<file path="mobile-app/.git/logs/HEAD">
+0000000000000000000000000000000000000000 191615223f6b3b8c95075acb6cfa07af65451c7e Kishore-T-U <highschoolstudent024@gmail.com> 1788597616 +0530	commit (initial): Initial commit
+</file>
+
+<file path="mobile-app/.git/refs/heads/master">
+191615223f6b3b8c95075acb6cfa07af65451c7e
+</file>
+
+<file path="mobile-app/.git/COMMIT_EDITMSG">
+Initial commit
+
+Generated by create-expo-app 4.0.0.
+</file>
+
+<file path="mobile-app/.git/config">
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+</file>
+
+<file path="mobile-app/.git/description">
+Unnamed repository; edit this file 'description' to name the repository.
+</file>
+
+<file path="mobile-app/.git/HEAD">
+ref: refs/heads/master
+</file>
+
+<file path="mobile-app/.gitignore">
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+</file>
+
+<file path="mobile-app/AGENTS.md">
+# Expo HAS CHANGED
+
+Read the exact versioned docs at https://docs.expo.dev/versions/v57.0.0/ before writing any code.
+</file>
+
+<file path="mobile-app/app.json">
+{
+  "expo": {
+    "name": "mobile-app",
+    "slug": "mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
+</file>
+
+<file path="mobile-app/App.tsx">
+import { useEffect, useState } from 'react';
+import { StyleSheet, Text } from 'react-native';
+import { SafeAreaView, SafeAreaProvider } from 'react-native-safe-area-context';
+
+export default function App() {
+  const [status, setStatus] = useState("Connecting to Claim Engine...");
+
+  // Replace this with your computer's actual local IPv4 address
+  const API_URL = "http://11.12.144.186:8000";
+
+  useEffect(() => {
+    fetch(API_URL)
+      .then(response => response.json())
+      .then(data => setStatus(data.status))
+      .catch(error => setStatus("Offline / Node Unreachable"));
+  }, []);
+
+  return (
+    <SafeAreaProvider>
+      <SafeAreaView style={styles.container}>
+        <Text style={styles.title}>HoneyChain-AE</Text>
+        <Text style={styles.status}>{status}</Text>
+      </SafeAreaView>
+    </SafeAreaProvider>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#004B87',
+  },
+  status: {
+    marginTop: 10,
+    fontSize: 16,
+    color: '#E69138',
+  },
+});
+</file>
+
+<file path="mobile-app/CLAUDE.md">
+@AGENTS.md
+</file>
+
+<file path="mobile-app/index.ts">
+import { registerRootComponent } from 'expo';
+
+import App from './App';
+
+// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
+// It also ensures that whether you load the app in Expo Go or in a native build,
+// the environment is set up appropriately
+registerRootComponent(App);
+</file>
+
+<file path="mobile-app/LICENSE">
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</file>
+
+<file path="mobile-app/package.json">
+{
+  "name": "mobile-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~57.0.20",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.7.0"
+  },
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.3",
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
+</file>
+
+<file path="mobile-app/tsconfig.json">
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true
+  }
+}
+</file>
+
+<file path="honeychain-ae/app/api/analyze/route.ts">
+import { NextResponse } from 'next/server';
+
+export async function POST(request: Request) {
+  try {
+    // Read the incoming audio/image data from the frontend
+    const formData = await request.formData();
+    
+    // Simulate a brief 1.5-second processing delay for the "AI"
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+
+    // Return the simulated AI risk analysis
+    return NextResponse.json({
+      status: "Normal",
+      confidence: "96%",
+      message: "Diagnostics normal. Proceed with harvest logging."
+    });
+
+  } catch (error) {
+    return NextResponse.json({ error: "Failed to process media" }, { status: 500 });
+  }
+}
+</file>
+
+<file path="honeychain-ae/app/login/page.tsx">
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { createClient } from "@/lib/supabaseClient";
+import { getProfile, dashboardPathForRole, type UserRole } from "@/lib/auth";
+
+const roleOptions: { value: UserRole; label: string }[] = [
+  { value: "beekeeper", label: "Beekeeper" },
+  { value: "fpo_collector", label: "FPO / Collector" },
+  { value: "buyer_processor", label: "Buyer / Processor" },
+  { value: "government", label: "Government" },
+  { value: "consumer", label: "Consumer" },
+];
+
+export default function LoginPage() {
+  const router = useRouter();
+  const supabase = createClient();
+
+  const [mode, setMode] = useState<"signin" | "signup">("signin");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [fullName, setFullName] = useState("");
+  const [role, setRole] = useState<UserRole>("beekeeper");
+  const [error, setError] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  async function handleSignIn(e: React.FormEvent) {
+    e.preventDefault();
+    setLoading(true);
+    setError(null);
+
+    const { data, error: signInError } = await supabase.auth.signInWithPassword({
+      email,
+      password,
+    });
+
+    if (signInError || !data.user) {
+      setError(signInError?.message ?? "Sign in failed.");
+      setLoading(false);
+      return;
+    }
+
+    const profile = await getProfile(supabase, data.user.id);
+    router.push(dashboardPathForRole(profile?.role ?? "consumer"));
+  }
+
+  async function handleSignUp(e: React.FormEvent) {
+    e.preventDefault();
+    setLoading(true);
+    setError(null);
+
+    const { data, error: signUpError } = await supabase.auth.signUp({
+      email,
+      password,
+      options: { data: { full_name: fullName } },
+    });
+
+    if (signUpError || !data.user) {
+      setError(signUpError?.message ?? "Sign up failed.");
+      setLoading(false);
+      return;
+    }
+
+    // The DB trigger (see supabase/schema.sql) already created a profile
+    // row with the default role. Update it to the role picked here.
+    const { error: roleError } = await supabase
+      .from("profiles")
+      .update({ role })
+      .eq("id", data.user.id);
+
+    if (roleError) {
+      setError(
+        "Account created, but role could not be set: " + roleError.message
+      );
+      setLoading(false);
+      return;
+    }
+
+    router.push(dashboardPathForRole(role));
+  }
+
+  const isSignup = mode === "signup";
+
+  return (
+    <main className="mx-auto flex min-h-screen max-w-sm flex-col justify-center px-6 py-16">
+      <p className="font-mono text-xs tracking-wide text-comb-700/70">
+        HoneyChain-AE
+      </p>
+      <h1 className="mt-2 font-display text-2xl italic text-comb-950">
+        {isSignup ? "Create an account" : "Sign in"}
+      </h1>
+
+      <form
+        onSubmit={isSignup ? handleSignUp : handleSignIn}
+        className="mt-8 flex flex-col gap-4"
+      >
+        {isSignup && (
+          <label className="flex flex-col gap-1 text-sm">
+            Full name
+            <input
+              type="text"
+              required
+              value={fullName}
+              onChange={(e) => setFullName(e.target.value)}
+              className="border border-comb-700/30 bg-transparent px-3 py-2 text-sm outline-none focus:border-comb-950"
+            />
+          </label>
+        )}
+
+        <label className="flex flex-col gap-1 text-sm">
+          Email
+          <input
+            type="email"
+            required
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="border border-comb-700/30 bg-transparent px-3 py-2 text-sm outline-none focus:border-comb-950"
+          />
+        </label>
+
+        <label className="flex flex-col gap-1 text-sm">
+          Password
+          <input
+            type="password"
+            required
+            minLength={6}
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            className="border border-comb-700/30 bg-transparent px-3 py-2 text-sm outline-none focus:border-comb-950"
+          />
+        </label>
+
+        {isSignup && (
+          <label className="flex flex-col gap-1 text-sm">
+            I am a...
+            <select
+              value={role}
+              onChange={(e) => setRole(e.target.value as UserRole)}
+              className="border border-comb-700/30 bg-transparent px-3 py-2 text-sm outline-none focus:border-comb-950"
+            >
+              {roleOptions.map((r) => (
+                <option key={r.value} value={r.value}>
+                  {r.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+
+        {error && (
+          <p className="border border-rust-600/40 px-3 py-2 text-sm text-rust-600">
+            {error}
+          </p>
+        )}
+
+        <button
+          type="submit"
+          disabled={loading}
+          className="mt-2 border border-comb-950 bg-comb-950 px-4 py-2.5 text-sm font-medium text-parchment transition-colors hover:bg-comb-800 disabled:opacity-50"
+        >
+          {loading ? "Please wait..." : isSignup ? "Create account" : "Sign in"}
+        </button>
+      </form>
+
+      <button
+        onClick={() => setMode(isSignup ? "signin" : "signup")}
+        className="mt-6 text-left text-sm text-comb-700 underline underline-offset-2"
+      >
+        {isSignup
+          ? "Already have an account? Sign in"
+          : "New here? Create an account"}
+      </button>
+    </main>
+  );
+}
+</file>
+
+<file path="honeychain-ae/app/globals.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-comb-700/20;
+  }
+  ::selection {
+    @apply bg-amber-400/40;
+  }
+  :focus-visible {
+    outline: 2px solid theme("colors.amber.500");
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* A record in the evidence ledger — hairline rule, no shadow, no
+     border-radius. The visual language is a paper ledger, not a SaaS
+     card stack: this is a deliberate structural choice tied to the
+     brief (chain-of-custody / audit evidence), not decoration. */
+  .ledger-panel {
+    @apply border border-comb-700/30 bg-parchment;
+  }
+  .ledger-row {
+    @apply flex items-baseline justify-between border-b border-comb-700/15 py-2 text-sm last:border-b-0;
+  }
+  .stamp {
+    @apply inline-flex items-center gap-1.5 border px-2 py-0.5 text-xs font-mono;
+  }
+  .stamp-verified {
+    @apply stamp border-sage-600/40 text-sage-600;
+  }
+  .stamp-pending {
+    @apply stamp border-amber-600/40 text-amber-600;
+  }
+  .stamp-rejected {
+    @apply stamp border-rust-600/40 text-rust-600;
+  }
+}
+</file>
+
+<file path="honeychain-ae/app/page.tsx">
+import Link from "next/link";
+
+const roles = [
+  {
+    id: "beekeeper",
+    label: "Beekeeper",
+    detail:
+      "Hive sensor readings, confidence-gated disease-risk alerts, harvest logging.",
+  },
+  {
+    id: "fpo_collector",
+    label: "FPO / Collector",
+    detail: "Measured-mass intake, blend genealogy, evidence-backed sourcing.",
+  },
+  {
+    id: "buyer_processor",
+    label: "Buyer / Processor",
+    detail:
+      "Eligible / ineligible state per lot, with the missing evidence named explicitly.",
+  },
+  {
+    id: "government",
+    label: "Government",
+    detail: "Ecosystem-level view, complementing existing traceability portals.",
+  },
+  {
+    id: "consumer",
+    label: "Consumer",
+    detail: "HoneyPass: a simple story view, and an optional technical evidence view.",
+  },
+];
+
+export default function LandingPage() {
+  return (
+    <main className="mx-auto min-h-screen max-w-3xl px-6 py-16 sm:py-24">
+      <p className="font-mono text-xs tracking-wide text-comb-700/70">
+        HoneyChain-AE — prototype interface
+      </p>
+
+      <h1 className="mt-4 max-w-xl font-display text-4xl italic leading-tight text-comb-950 sm:text-5xl">
+        Claims should never outrun the evidence behind them.
+      </h1>
+
+      <p className="mt-6 max-w-lg text-comb-800">
+        Selective sensor evidence, physical harvest binding, and
+        transformation-aware assurance — so a downstream honey claim is only
+        ever as strong as what was actually measured.
+      </p>
+
+      <div className="mt-10 flex gap-3">
+        <Link
+          href="/login"
+          className="border border-comb-950 bg-comb-950 px-5 py-2.5 text-sm font-medium text-parchment transition-colors hover:bg-comb-800"
+        >
+          Sign in
+        </Link>
+        <Link
+          href="/login?mode=signup"
+          className="border border-comb-950 px-5 py-2.5 text-sm font-medium text-comb-950 transition-colors hover:bg-comb-950/5"
+        >
+          Create an account
+        </Link>
+      </div>
+
+      <section className="mt-20">
+        <h2 className="font-mono text-xs uppercase tracking-wide text-comb-700/70">
+          Five views into the same ledger
+        </h2>
+        <div className="ledger-panel mt-4 divide-y divide-comb-700/15">
+          {roles.map((role) => (
+            <div key={role.id} className="flex flex-col gap-1 px-4 py-4 sm:flex-row sm:items-baseline sm:gap-6">
+              <span className="w-40 shrink-0 font-medium text-comb-950">
+                {role.label}
+              </span>
+              <span className="text-sm text-comb-700">{role.detail}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+    </main>
+  );
+}
+</file>
+
+<file path="honeychain-ae/components/DashboardShell.tsx">
+"use client";
+
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { createClient } from "@/lib/supabaseClient";
+import { getProfile, dashboardPathForRole, type UserRole, type Profile } from "@/lib/auth";
+
+/**
+ * Wraps every /dashboard/* page. Confirms the signed-in user's role
+ * matches this dashboard (redirects them to their own dashboard if not),
+ * and renders a small ledger-style header with sign-out.
+ *
+ * This is the client-side half of role gating — middleware.ts handles
+ * "are you signed in at all" before the page even loads.
+ */
+export default function DashboardShell({
+  requiredRole,
+  title,
+  children,
+}: {
+  requiredRole: UserRole;
+  title: string;
+  children: React.ReactNode;
+}) {
+  const router = useRouter();
+  const supabase = createClient();
+  const [profile, setProfile] = useState<Profile | null>(null);
+  const [checked, setChecked] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+
+    async function run() {
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+
+      if (!user) {
+        router.replace("/login");
+        return;
+      }
+
+      const p = await getProfile(supabase, user.id);
+      if (!active) return;
+
+      if (!p || p.role !== requiredRole) {
+        router.replace(dashboardPathForRole(p?.role ?? "consumer"));
+        return;
+      }
+
+      setProfile(p);
+      setChecked(true);
+    }
+
+    run();
+    return () => {
+      active = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [requiredRole]);
+
+  async function handleSignOut() {
+    await supabase.auth.signOut();
+    router.replace("/login");
+  }
+
+  if (!checked) {
+    return (
+      <main className="flex min-h-screen items-center justify-center">
+        <p className="font-mono text-sm text-comb-700">Checking access...</p>
+      </main>
+    );
+  }
+
+  return (
+    <main className="mx-auto min-h-screen max-w-4xl px-6 py-10">
+      <header className="flex items-center justify-between border-b border-comb-700/20 pb-4">
+        <div>
+          <p className="font-mono text-xs tracking-wide text-comb-700/70">
+            HoneyChain-AE
+          </p>
+          <h1 className="font-display text-2xl italic text-comb-950">
+            {title}
+          </h1>
+        </div>
+        <div className="text-right text-sm">
+          <p className="text-comb-950">{profile?.full_name ?? "—"}</p>
+          <button
+            onClick={handleSignOut}
+            className="text-comb-700 underline underline-offset-2"
+          >
+            Sign out
+          </button>
+        </div>
+      </header>
+
+      <div className="mt-8">{children}</div>
+    </main>
+  );
+}
+</file>
+
+<file path="honeychain-ae/components/logo.tsx">
+export function HoneyChainLogo() {
+  return (
+    <div className="flex items-center gap-2">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        {/* Hexagon Node (Blockchain/Honeycomb Background) */}
+        <path 
+          d="M18 2L31.1769 9.5V24.5L18 32L4.82304 24.5V9.5L18 2Z" 
+          fill="#FEF3C7" 
+          stroke="#D97706" 
+          strokeWidth="2.5" 
+        />
+        
+        {/* Honey Drop (Positioned Above) */}
+        <path 
+          d="M18 6 C15.5 9.5 14 11.5 14 13.5 C14 15.7 15.8 17.5 18 17.5 C20.2 17.5 22 15.7 22 13.5 C22 11.5 20.5 9.5 18 6 Z" 
+          fill="#F59E0B" 
+        />
+
+        {/* Cute Vector Bee (Positioned Below) */}
+        {/* Wings */}
+        <ellipse cx="14.5" cy="20.5" rx="2.5" ry="1.5" transform="rotate(-30 14.5 20.5)" fill="white" opacity="0.9" stroke="#92400E" strokeWidth="0.5"/>
+        <ellipse cx="21.5" cy="20.5" rx="2.5" ry="1.5" transform="rotate(30 21.5 20.5)" fill="white" opacity="0.9" stroke="#92400E" strokeWidth="0.5"/>
+        
+        {/* Bee Body (Abdomen & Thorax) */}
+        <ellipse cx="18" cy="23.2" rx="3.5" ry="4.5" fill="#FBBF24" stroke="#78350F" strokeWidth="1"/>
+        {/* Body Stripes */}
+        <path d="M15.2 21.7H20.8M14.8 23.7H21.2" stroke="#78350F" strokeWidth="0.8" strokeLinecap="round"/>
+        
+        {/* Bee Head */}
+        <circle cx="18" cy="18" r="1.8" fill="#78350F"/>
+      </svg>
+      <span className="font-bold tracking-tight text-slate-900 text-lg">
+        Honey<span className="text-amber-600">Chain</span>
+      </span>
+    </div>
+  );
+}
+</file>
+
+<file path="honeychain-ae/lib/auth.ts">
+import type { SupabaseClient } from "@supabase/supabase-js";
+
+export type UserRole =
+  | "beekeeper"
+  | "fpo_collector"
+  | "buyer_processor"
+  | "government"
+  | "consumer";
+
+export interface Profile {
+  id: string;
+  full_name: string | null;
+  role: UserRole;
+  organization: string | null;
+}
+
+export async function getProfile(
+  supabase: SupabaseClient,
+  userId: string
+): Promise<Profile | null> {
+  const { data, error } = await supabase
+    .from("profiles")
+    .select("id, full_name, role, organization")
+    .eq("id", userId)
+    .single();
+
+  if (error) {
+    console.error("[HoneyChain-AE] Failed to load profile:", error.message);
+    return null;
+  }
+
+  return data as Profile;
+}
+
+export function dashboardPathForRole(role: UserRole): string {
+  return `/dashboard/${role === "fpo_collector" ? "fpo" : role === "buyer_processor" ? "buyer" : role}`;
+}
+</file>
+
+<file path="honeychain-ae/lib/supabaseServer.ts">
+import { createServerClient } from "@supabase/ssr";
+import { cookies } from "next/headers";
+
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+
+// Use inside Server Components / Route Handlers to read the logged-in
+// user's session from cookies (set by the browser client on login).
+export function createServerSupabaseClient() {
+  const cookieStore = cookies();
+
+  return createServerClient(supabaseUrl, supabaseAnonKey, {
+    cookies: {
+      get(name: string) {
+        return cookieStore.get(name)?.value;
+      },
+      set() {
+        // No-op in Server Components — session refresh happens in
+        // middleware.ts instead. Safe to leave empty here.
+      },
+      remove() {
+        // No-op — see note above.
+      },
+    },
+  });
+}
+</file>
+
+<file path="honeychain-ae/public/logo.svg">
+<svg width="512" height="512" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M18 2L31.1769 9.5V24.5L18 32L4.82304 24.5V9.5L18 2Z" fill="#FEF3C7" stroke="#D97706" strokeWidth="2.5" />
+  <path d="M18 6 C15.5 9.5 14 11.5 14 13.5 C14 15.7 15.8 17.5 18 17.5 C20.2 17.5 22 15.7 22 13.5 C22 11.5 20.5 9.5 18 6 Z" fill="#F59E0B" />
+  <ellipse cx="14.5" cy="20.5" rx="2.5" ry="1.5" transform="rotate(-30 14.5 20.5)" fill="white" opacity="0.9" stroke="#92400E" strokeWidth="0.5"/>
+  <ellipse cx="21.5" cy="20.5" rx="2.5" ry="1.5" transform="rotate(30 21.5 20.5)" fill="white" opacity="0.9" stroke="#92400E" strokeWidth="0.5"/>
+  <ellipse cx="18" cy="23.2" rx="3.5" ry="4.5" fill="#FBBF24" stroke="#78350F" strokeWidth="1"/>
+  <path d="M15.2 21.7H20.8M14.8 23.7H21.2" stroke="#78350F" strokeWidth="0.8" strokeLinecap="round"/>
+  <circle cx="18" cy="18" r="1.8" fill="#78350F"/>
+</svg>
+</file>
+
+<file path="honeychain-ae/public/manifest.json">
+{
+  "name": "HoneyChain-AE",
+  "short_name": "HoneyChain",
+  "description": "Multi-role supply chain traceability platform for honey production",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#D97706",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+</file>
+
+<file path="honeychain-ae/.gitignore">
+node_modules
+.next
+out
+.env
+.env.local
+.vercel
+*.log
+.DS_Store
+</file>
+
+<file path="honeychain-ae/global.d.ts">
+declare module "*.css";
+</file>
+
+<file path="honeychain-ae/next.config.js">
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+};
+
+module.exports = nextConfig;
+</file>
+
+<file path="honeychain-ae/package.json">
+{
+  "name": "honeychain-ae",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "@supabase/ssr": "^0.5.1",
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.5.3"
+  }
+}
+</file>
+
+<file path="honeychain-ae/postcss.config.js">
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+</file>
+
+<file path="honeychain-ae/README.md">
+# HoneyChain-AE — frontend prototype
+
+Role-based interface scaffold for HoneyChain-AE: Beekeeper, FPO/Collector,
+Buyer/Processor, Government, and Consumer each get their own dashboard,
+gated by Supabase auth + a `role` column on each user's profile.
+
+This is a **primary-level interface** — the UI, routing, auth, and role
+gating are real and working; the domain logic (ML risk scoring, the Claim
+Engine, TAAC, the EVM commit) is stubbed with `TODO` comments pointing at
+where each piece plugs in later.
+
+## 1. What you need before you start
+
+- Node.js 18.18+ (check with `node -v`)
+- A free [Supabase](https://supabase.com) account
+- VS Code + the "ES7+ React/Redux" and "Tailwind CSS IntelliSense" extensions (optional but helpful)
+- A GitHub account, and a [Vercel](https://vercel.com) account (sign in with GitHub — it's free for this)
+
+## 2. Set up Supabase (do this first)
+
+1. Go to [supabase.com](https://supabase.com) → **New project**. Pick any
+   name/region, set a database password (save it somewhere).
+2. Once the project is ready, open **SQL Editor** → **New query**, paste
+   in the entire contents of [`supabase/schema.sql`](supabase/schema.sql)
+   from this repo, and run it. This creates the `profiles`, `hive_evidence`,
+   `harvest_events`, and `claims` tables, plus row-level-security policies
+   and the auto-profile-creation trigger.
+3. Go to **Settings → API**. You'll need two values from here in the next step:
+   - **Project URL** — looks like `https://xxxxxxxx.supabase.co`
+   - **anon / public** key — a long string under "Project API keys"
+
+## 3. Open the project in VS Code
+
+```bash
+cd honeychain-ae
+npm install
+cp .env.local.example .env.local
+```
+
+Open `.env.local` in VS Code and fill in the two values from step 2:
+
+```
+NEXT_PUBLIC_SUPABASE_URL=https://xxxxxxxx.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
+```
+
+Then run it locally:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). Click **Create an
+account**, pick a role, and you should land on that role's dashboard. The
+Beekeeper dashboard has a "Log simulated reading" button that writes a
+real row to Supabase — check the `hive_evidence` table in the Supabase
+dashboard (Table Editor) to confirm it landed.
+
+> **If you get stuck here**, the most common issue is `.env.local` not
+> being filled in, or the SQL from step 2 not having been run yet. Both
+> show up as a console error mentioning "Missing Supabase env vars" or a
+> failed table query.
+
+## 4. Push to GitHub
+
+```bash
+git init
+git add .
+git commit -m "Initial HoneyChain-AE frontend scaffold"
+```
+
+Create a new empty repo on GitHub (no README/license — this project
+already has one), then:
+
+```bash
+git remote add origin https://github.com/<your-username>/<your-repo>.git
+git branch -M main
+git push -u origin main
+```
+
+`.env.local` is in `.gitignore`, so your Supabase keys are **not** pushed —
+good, the anon key is safe to expose in the browser anyway, but keep this
+habit for the service-role key later.
+
+## 5. Deploy on Vercel
+
+1. Go to [vercel.com/new](https://vercel.com/new), import the GitHub repo
+   you just pushed.
+2. Vercel auto-detects Next.js — no build settings to change.
+3. Before deploying, open **Environment Variables** and add the same two
+   values from your `.env.local`:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+4. Click **Deploy**. Every push to `main` after this redeploys
+   automatically.
+
+## Project structure
+
+```
+app/
+  page.tsx                 Landing page
+  login/page.tsx            Sign in / sign up (role picked at signup)
+  dashboard/
+    beekeeper/page.tsx      Hive evidence (live Supabase read + write demo)
+    fpo/page.tsx             Harvest intake
+    buyer/page.tsx           Lot eligibility / claims
+    government/page.tsx      Ecosystem view (placeholder)
+    consumer/page.tsx        HoneyPass (story / technical view toggle)
+components/
+  DashboardShell.tsx        Role check + header, wraps every dashboard page
+lib/
+  supabaseClient.ts          Browser Supabase client  <-- needs your keys
+  supabaseServer.ts          Server-side Supabase client
+  auth.ts                    Profile fetch + role-to-path helper
+middleware.ts                 Redirects signed-out users away from /dashboard
+supabase/schema.sql            Run this in the Supabase SQL editor
+```
+
+## Where the important gaps are (marked `TODO` in code)
+
+- **`app/dashboard/beekeeper/page.tsx`** — the "Log simulated reading"
+  button stands in for the real ESP32-S3 sensor pipeline.
+- **`app/dashboard/fpo/page.tsx`** — no intake form yet; needs the
+  stable-weight rule from HarvestTrust-Lite before it writes real rows.
+- **`app/dashboard/buyer/page.tsx`** and **`government/page.tsx`** — read
+  directly from the `claims` table; swap this for the real Claim
+  Engine/TAAC service once it exists.
+- **`app/dashboard/consumer/page.tsx`** — no QR scanning yet; both views
+  are static placeholders.
+- **Role-based RLS policies** in `supabase/schema.sql` are intentionally
+  loose (any signed-in user can read most tables) — tighten these once
+  the per-role access rules are finalized.
+
+## Next steps to discuss
+
+- Do you want email confirmation required on signup, or should accounts
+  work immediately (Supabase: Authentication → Providers → Email)?
+- Should FPO/Collector and Buyer/Processor be able to create accounts
+  freely, or should those be invite-only / assigned by an admin?
+</file>
+
+<file path="honeychain-ae/tailwind.config.ts">
+import type { Config } from "tailwindcss";
+
+// Design tokens for HoneyChain-AE.
+// Palette is built around the evidence-ledger metaphor, not a generic SaaS
+// look: charcoal comb-black, a restrained honey amber (kept well away from
+// #D97757), a sage "verified" green, and a muted rust reserved for
+// unresolved/rejected claims only.
+const config: Config = {
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        comb: {
+          950: "#17140F",
+          900: "#211C14",
+          800: "#332B1E",
+          700: "#4A3F2B",
+        },
+        parchment: "#F1ECDD",
+        amber: {
+          600: "#B9852B",
+          500: "#C98A2B",
+          400: "#D9A650",
+        },
+        sage: {
+          600: "#4C5A3F",
+          500: "#5C6E4F",
+        },
+        rust: {
+          600: "#8C4A3A",
+        },
+      },
+      fontFamily: {
+        display: ["var(--font-display)"],
+        body: ["var(--font-body)"],
+        mono: ["var(--font-mono)"],
+      },
+      borderRadius: {
+        none: "0px",
+        sm: "2px",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
+</file>
+
+<file path="honeychain-ae/tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
+</file>
+
+<file path="lib/auth.ts">
+import type { SupabaseClient } from "@supabase/supabase-js";
+
+export type UserRole =
+  | "beekeeper"
+  | "fpo_collector"
+  | "buyer_processor"
+  | "government"
+  | "consumer";
+
+export interface Profile {
+  id: string;
+  full_name: string | null;
+  role: UserRole;
+  organization: string | null;
+}
+
+export async function getProfile(
+  supabase: SupabaseClient,
+  userId: string
+): Promise<Profile | null> {
+  const { data, error } = await supabase
+    .from("profiles")
+    .select("id, full_name, role, organization")
+    .eq("id", userId)
+    .single();
+
+  if (error) {
+    console.error("[HoneyChain-AE] Failed to load profile:", error.message);
+    return null;
+  }
+
+  return data as Profile;
+}
+
+export function dashboardPathForRole(role: UserRole): string {
+  return `/dashboard/${role === "fpo_collector" ? "fpo" : role === "buyer_processor" ? "buyer" : role}`;
+}
+</file>
+
+<file path="lib/supabaseClient.ts">
+import { createBrowserClient } from "@supabase/ssr";
+
+// <<< NEEDS YOUR SUPABASE CREDENTIALS >>>
+// These come from NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY
+// in .env.local (copy .env.local.example -> .env.local and fill them in).
+// Get them from: Supabase dashboard -> your project -> Settings -> API.
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+if (!supabaseUrl || !supabaseAnonKey) {
+  // Loud, early failure instead of a silent broken client — this is the
+  // single most common first-run problem for this project.
+  console.warn(
+    "[HoneyChain-AE] Missing Supabase env vars. Copy .env.local.example to " +
+      ".env.local and fill in NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY."
+  );
+}
+
+export function createClient() {
+  return createBrowserClient(supabaseUrl ?? "", supabaseAnonKey ?? "");
+}
+</file>
+
+<file path="lib/supabaseServer.ts">
+import { createServerClient } from "@supabase/ssr";
+import { cookies } from "next/headers";
+
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+
+// Use inside Server Components / Route Handlers to read the logged-in
+// user's session from cookies (set by the browser client on login).
+export function createServerSupabaseClient() {
+  const cookieStore = cookies();
+
+  return createServerClient(supabaseUrl, supabaseAnonKey, {
+    cookies: {
+      get(name: string) {
+        return cookieStore.get(name)?.value;
+      },
+      set() {
+        // No-op in Server Components — session refresh happens in
+        // middleware.ts instead. Safe to leave empty here.
+      },
+      remove() {
+        // No-op — see note above.
+      },
+    },
+  });
+}
+</file>
+
+<file path="supabase/schema.sql">
+-- ============================================================
+-- HoneyChain-AE — starter schema
+-- Run this once in: Supabase dashboard -> SQL Editor -> New query
+-- ============================================================
+
+-- 1. Roles -----------------------------------------------------
+create type public.user_role as enum (
+  'beekeeper',
+  'fpo_collector',
+  'buyer_processor',
+  'government',
+  'consumer'
+);
+
+-- 2. Profiles ----------------------------------------------------
+-- One row per auth user, holding which role they get in the app.
+-- Created automatically by the trigger below whenever someone signs up.
+create table public.profiles (
+  id uuid primary key references auth.users (id) on delete cascade,
+  full_name text,
+  role public.user_role not null default 'consumer',
+  organization text, -- e.g. FPO name, buyer company, hive apiary id
+  created_at timestamptz not null default now()
+);
+
+alter table public.profiles enable row level security;
+
+create policy "Users can read their own profile"
+  on public.profiles for select
+  using (auth.uid() = id);
+
+create policy "Users can update their own profile"
+  on public.profiles for update
+  using (auth.uid() = id);
+
+-- Auto-create a profile row on signup. Role defaults to 'consumer';
+-- change it afterwards from the Supabase table editor while testing,
+-- or build an admin screen for it later.
+create function public.handle_new_user()
+returns trigger as $$
+begin
+  insert into public.profiles (id, full_name)
+  values (new.id, new.raw_user_meta_data ->> 'full_name');
+  return new;
+end;
+$$ language plpgsql security definer;
+
+create trigger on_auth_user_created
+  after insert on auth.users
+  for each row execute procedure public.handle_new_user();
+
+-- 3. Domain tables (stubs matching the HoneyChain-AE evidence model) ---
+-- These are intentionally minimal so the dashboards have real data to
+-- read/write against. Extend freely as the schema in the design doc
+-- (HarvestTrust-Lite, Claim Engine, TAAC, etc.) gets implemented.
+
+create table public.hive_evidence (
+  id uuid primary key default gen_random_uuid(),
+  apiary_id text not null,
+  beekeeper_id uuid references public.profiles (id),
+  temperature_c numeric,
+  humidity_pct numeric,
+  acoustic_risk_score numeric, -- 0-1, output of the ML disease-risk model
+  sensor_ok boolean not null default true,
+  recorded_at timestamptz not null default now()
+);
+
+create table public.harvest_events (
+  id uuid primary key default gen_random_uuid(),
+  apiary_id text not null,
+  container_id text not null,
+  measured_mass_kg numeric not null,
+  operator_id uuid references public.profiles (id),
+  fpo_collector_id uuid references public.profiles (id),
+  recorded_at timestamptz not null default now()
+);
+
+create table public.claims (
+  id uuid primary key default gen_random_uuid(),
+  harvest_event_id uuid references public.harvest_events (id),
+  claim_type text not null, -- e.g. 'origin', 'purity', 'no-blend'
+  status text not null default 'pending', -- pending | supported | rejected
+  evidence_summary text,
+  reviewed_by uuid references public.profiles (id), -- buyer/government reviewer
+  created_at timestamptz not null default now()
+);
+
+alter table public.hive_evidence enable row level security;
+alter table public.harvest_events enable row level security;
+alter table public.claims enable row level security;
+
+-- Simple starting policies: any signed-in user can read; only the
+-- owning beekeeper/collector can write their own rows. Tighten these
+-- per-role once the real access rules are finalized.
+create policy "Signed-in users can read hive evidence"
+  on public.hive_evidence for select
+  using (auth.role() = 'authenticated');
+
+create policy "Beekeepers manage their own hive evidence"
+  on public.hive_evidence for insert
+  with check (auth.uid() = beekeeper_id);
+
+create policy "Signed-in users can read harvest events"
+  on public.harvest_events for select
+  using (auth.role() = 'authenticated');
+
+create policy "Signed-in users can read claims"
+  on public.claims for select
+  using (auth.role() = 'authenticated');
+</file>
+
+<file path="next-env.d.ts">
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
+
+// NOTE: This file should not be edited
+// see https://nextjs.org/docs/app/building-your-application/configuring/typescript for more information.
+</file>
+
+<file path="next.config.js">
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+};
+
+module.exports = nextConfig;
+</file>
+
+<file path="package.json">
+{
+  "name": "honeychain-ae",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "@supabase/ssr": "^0.5.1",
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.5.3"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+</file>
+
+<file path="tailwind.config.ts">
+import type { Config } from "tailwindcss";
+
+// Design tokens for HoneyChain-AE.
+// Palette is built around the evidence-ledger metaphor, not a generic SaaS
+// look: charcoal comb-black, a restrained honey amber (kept well away from
+// #D97757), a sage "verified" green, and a muted rust reserved for
+// unresolved/rejected claims only.
+const config: Config = {
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        comb: {
+          950: "#17140F",
+          900: "#211C14",
+          800: "#332B1E",
+          700: "#4A3F2B",
+        },
+        parchment: "#F1ECDD",
+        amber: {
+          600: "#B9852B",
+          500: "#C98A2B",
+          400: "#D9A650",
+        },
+        sage: {
+          600: "#4C5A3F",
+          500: "#5C6E4F",
+        },
+        rust: {
+          600: "#8C4A3A",
+        },
+      },
+      fontFamily: {
+        display: ["var(--font-display)"],
+        body: ["var(--font-body)"],
+        mono: ["var(--font-mono)"],
+      },
+      borderRadius: {
+        none: "0px",
+        sm: "2px",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
+</file>
+
+<file path="honeychain-ae/app/dashboard/buyer/page.tsx">
+"use client";
+
+import { useState, useEffect } from "react";
+import { createClient } from "@/lib/supabaseClient";
+import { useRouter } from "next/navigation";
+
+export default function BuyerDashboard() {
+  const router = useRouter();
+  const supabase = createClient();
+  
+  const [companyName, setCompanyName] = useState("");
+  const [contactEmail, setContactEmail] = useState("");
+  const [qtyNeeded, setQtyNeeded] = useState("");
+  const [priceOffered, setPriceOffered] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  
+  const [allBids, setAllBids] = useState<any[]>([]);
+  const [myTransactions, setMyTransactions] = useState<any[]>([]);
+  
+  // Retail & Analytics State
+  const [retailProducts, setRetailProducts] = useState<any[]>([]);
+  const [consumerSales, setConsumerSales] = useState<any[]>([]);
+  const [productName, setProductName] = useState("");
+  const [productDesc, setProductDesc] = useState("");
+  const [bottlePrice, setBottlePrice] = useState("");
+  const [bottleStock, setBottleStock] = useState("");
+  const [weightPerBottle, setWeightPerBottle] = useState("");
+  const [publishingReceipt, setPublishingReceipt] = useState<string | null>(null);
+
+  const fetchData = async () => {
+    const { data: { user } } = await supabase.auth.getUser();
+    if (user && user.email) {
+      const verifiedName = user.email.split('@')[0].toUpperCase();
+      setCompanyName(verifiedName);
+      setContactEmail(user.email);
+
+      // Fetch procured lots
+      const { data: txs } = await supabase.from('honey_lots').select('*').eq('buyer_company', verifiedName).in('status', ['payment_pending', 'sold_to_processor', 'fully_bottled']);
+      if (txs) setMyTransactions(txs);
+
+      // Fetch published retail products
+      const { data: rProducts } = await supabase.from('retail_bottles').select('*').eq('company_name', verifiedName);
+      if (rProducts) setRetailProducts(rProducts);
+
+      // Fetch consumer purchases for analytics
+      const { data: cSales } = await supabase.from('consumer_transactions').select('*, retail_bottles!inner(company_name, price_per_bottle, product_name)').eq('retail_bottles.company_name', verifiedName);
+      if (cSales) setConsumerSales(cSales);
+    }
+
+    const { data: bids } = await supabase.from('buyer_demands').select('*').order('offered_price_per_kg', { ascending: false });
+    if (bids) setAllBids(bids);
+  };
+
+  useEffect(() => {
+    fetchData();
+    const channel = supabase.channel('buyer_sync')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'buyer_demands' }, fetchData)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'honey_lots' }, fetchData)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'retail_bottles' }, fetchData)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'consumer_transactions' }, fetchData)
+      .subscribe();
+    return () => { supabase.removeChannel(channel); };
+  }, [supabase]);
+
+  const submitDemand = async () => {
+    if (!companyName || !contactEmail || !qtyNeeded || !priceOffered) return alert("Fill all fields");
+    setIsSubmitting(true);
+    await supabase.from('buyer_demands').upsert({
+      company_name: companyName, contact_email: contactEmail, requested_quantity_kg: parseFloat(qtyNeeded), offered_price_per_kg: parseFloat(priceOffered), updated_at: new Date().toISOString()
+    });
+    setIsSubmitting(false); setQtyNeeded(""); setPriceOffered("");
+  };
+
+  const payInvoice = async (receiptId: string) => {
+    await supabase.from('honey_lots').update({ status: 'sold_to_processor' }).eq('receipt_id', receiptId);
+    alert(`Payment successful! Receipt ${receiptId} unlocked.`);
+    fetchData();
+  };
+
+  const publishProduct = async (receiptId: string, availableVolume: number) => {
+    if (!productName || !bottlePrice || !bottleStock || !weightPerBottle) return alert("Fill all product details");
+    
+    const totalWeightNeeded = parseFloat(bottleStock) * parseFloat(weightPerBottle);
+    if (totalWeightNeeded > availableVolume) {
+      return alert(`Not enough inventory! You need ${totalWeightNeeded.toFixed(2)}kg, but batch has ${availableVolume.toFixed(2)}kg.`);
+    }
+
+    // 1. Insert product
+    await supabase.from('retail_bottles').insert({
+      company_name: companyName,
+      product_name: productName,
+      description: productDesc,
+      price_per_bottle: parseFloat(bottlePrice),
+      stock_quantity: parseInt(bottleStock),
+      parent_receipt_id: receiptId
+    });
+
+    // 2. Deduct from database lots to fix floating-point/state bug
+    const { data: lotsToUpdate } = await supabase.from('honey_lots').select('*').eq('receipt_id', receiptId);
+    if (lotsToUpdate) {
+      let remainingToDeduct = totalWeightNeeded;
+      for (const lot of lotsToUpdate) {
+        if (remainingToDeduct <= 0) break;
+        const deduct = Math.min(lot.quantity_kg, remainingToDeduct);
+        const newQty = lot.quantity_kg - deduct;
+        remainingToDeduct -= deduct;
+        
+        await supabase.from('honey_lots').update({ 
+          quantity_kg: parseFloat(newQty.toFixed(2)), 
+          status: newQty <= 0 ? 'fully_bottled' : 'sold_to_processor' 
+        }).eq('id', lot.id);
+      }
+    }
+
+    alert(`Product published! ${totalWeightNeeded.toFixed(2)}kg deducted from inventory.`);
+    setPublishingReceipt(null);
+    setProductName(""); setProductDesc(""); setBottlePrice(""); setBottleStock(""); setWeightPerBottle("");
+    fetchData();
+  };
+
+  const dropProduct = async (productId: string) => {
+    if (!confirm("Are you sure you want to drop/close sales for this product?")) return;
+    
+    const { error } = await supabase.from('retail_bottles').delete().eq('id', productId);
+    
+    if (error) {
+      alert("Error dropping product: " + error.message);
+    } else {
+      alert("Product sales dropped successfully.");
+      fetchData();
+    }
+  };
+
+  const groupedTransactions = Object.values(myTransactions.reduce((acc: any, tx: any) => {
+    if (!tx.receipt_id) return acc;
+    if (!acc[tx.receipt_id]) {
+      acc[tx.receipt_id] = { receipt_id: tx.receipt_id, buyer_company: tx.buyer_company, status: tx.status, total_volume: 0, total_amount: 0, apiaries: [] };
+    }
+    acc[tx.receipt_id].total_volume += tx.quantity_kg;
+    acc[tx.receipt_id].total_amount += (tx.quantity_kg * tx.price_per_kg);
+    acc[tx.receipt_id].apiaries.push(`${tx.apiary_id}: ${tx.quantity_kg}kg`);
+    if (tx.status === 'payment_pending') acc[tx.receipt_id].status = 'payment_pending';
+    return acc;
+  }, {}));
+
+  const totalRevenue = consumerSales.reduce((sum, s) => sum + s.total_paid, 0);
+  const totalUnitsSold = consumerSales.reduce((sum, s) => sum + s.quantity, 0);
+
+  return (
+    <div className="min-h-screen bg-slate-50 p-4 md:p-8 font-sans text-slate-800">
+      <div className="max-w-6xl mx-auto">
+        <div className="flex justify-between items-end border-b border-slate-300 pb-4 mb-8">
+          <div>
+            <h2 className="text-sm font-semibold text-indigo-600 uppercase tracking-widest">Processor Portal</h2>
+            <h1 className="text-3xl font-bold text-slate-900 mt-1">Marketplace & Retail Analytics</h1>
+          </div>
+          <button onClick={() => supabase.auth.signOut().then(() => router.push('/login'))} className="text-sm text-indigo-700 hover:underline">Sign out</button>
+        </div>
+
+        {/* ANALYTICS METRICS */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Total Retail Revenue</div>
+            <div className="text-2xl font-bold text-green-600">${totalRevenue.toFixed(2)}</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Consumer Bottles Sold</div>
+            <div className="text-2xl font-bold text-indigo-600">{totalUnitsSold} units</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Active Retail Listings</div>
+            <div className="text-2xl font-bold text-slate-800">{retailProducts.length} products</div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+          <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <h3 className="font-bold text-lg mb-4">Post Procurement Bid</h3>
+            <div className="flex flex-col gap-4 mb-6">
+              <div className="flex gap-4">
+                <input type="text" value={companyName} readOnly className="w-1/2 p-3 border rounded outline-none bg-slate-100 text-slate-500 font-bold" />
+                <input type="email" value={contactEmail} readOnly className="w-1/2 p-3 border rounded outline-none bg-slate-100 text-slate-500" />
+              </div>
+              <div className="flex gap-4">
+                <input type="number" value={qtyNeeded} onChange={e => setQtyNeeded(e.target.value)} className="w-1/2 p-3 border rounded outline-none" placeholder="Qty Needed (kg)"/>
+                <input type="number" value={priceOffered} onChange={e => setPriceOffered(e.target.value)} className="w-1/2 p-3 border rounded outline-none" placeholder="Price / kg ($)"/>
+              </div>
+            </div>
+            <button onClick={submitDemand} disabled={isSubmitting} className="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg">Broadcast Demand</button>
+          </div>
+
+          <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden flex flex-col max-h-[320px]">
+            <div className="p-4 bg-indigo-50 border-b border-indigo-100 font-bold text-indigo-900">Live Market Order Book</div>
+            <div className="overflow-y-auto">
+              <table className="w-full text-left">
+                <tbody className="divide-y divide-slate-100">
+                  {allBids.map(bid => (
+                    <tr key={bid.company_name}>
+                      <td className="p-3 font-bold">{bid.company_name} {bid.company_name === companyName && <span className="text-xs text-indigo-500">(You)</span>}</td>
+                      <td className="p-3">{bid.requested_quantity_kg} kg</td>
+                      <td className="p-3 text-right font-bold text-green-600">${bid.offered_price_per_kg}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        {/* PAYMENTS & INVOICES */}
+        <h3 className="font-bold text-xl mb-4">Payments & Receipts</h3>
+        <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden mb-8">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                <th className="p-4">Receipt ID</th>
+                <th className="p-4">Total Volume</th>
+                <th className="p-4">Total Amount</th>
+                <th className="p-4 text-right">Action / Status</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {groupedTransactions.map((tx: any) => (
+                <tr key={tx.receipt_id}>
+                  <td className="p-4 font-mono font-bold">{tx.receipt_id}</td>
+                  <td className="p-4">{tx.total_volume.toFixed(2)} kg</td>
+                  <td className="p-4 font-bold">${tx.total_amount.toFixed(2)}</td>
+                  <td className="p-4 text-right">
+                    {tx.status === 'payment_pending' ? (
+                      <button onClick={() => payInvoice(tx.receipt_id)} className="px-4 py-2 bg-green-600 text-white rounded font-bold text-sm">Pay Invoice</button>
+                    ) : (
+                      <span className="text-sm font-bold text-green-700">Paid & Authorized</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {/* RETAIL BOTTLING & MANAGEMENT */}
+        <h3 className="font-bold text-xl mb-4">Retail Bottling & Active Listings</h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          {groupedTransactions.filter((tx: any) => tx.status === 'sold_to_processor' || tx.status === 'fully_bottled').map((tx: any) => (
+            <div key={tx.receipt_id} className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+              <div className="flex justify-between items-start mb-4">
+                <div>
+                  <div className="text-xs font-bold text-indigo-600 uppercase">Procured Batch</div>
+                  <div className="font-mono font-bold text-slate-800">{tx.receipt_id}</div>
+                  <div className="text-sm text-slate-500">{tx.total_volume.toFixed(2)} kg Available</div>
+                </div>
+                {tx.total_volume > 0 && (
+                  <button onClick={() => setPublishingReceipt(tx.receipt_id)} className="px-4 py-2 bg-slate-800 text-white rounded font-bold text-sm">Package & Sell</button>
+                )}
+              </div>
+
+              {publishingReceipt === tx.receipt_id && (
+                <div className="mt-4 pt-4 border-t border-slate-100 flex flex-col gap-3">
+                  <input type="text" placeholder="Product Name (e.g. Pure Wild Honey)" value={productName} onChange={e => setProductName(e.target.value)} className="p-2 border rounded text-sm w-full outline-none" />
+                  <input type="text" placeholder="Marketing Description" value={productDesc} onChange={e => setProductDesc(e.target.value)} className="p-2 border rounded text-sm w-full outline-none" />
+                  <div className="flex gap-3">
+                    <input type="number" placeholder="Total Bottles" value={bottleStock} onChange={e => setBottleStock(e.target.value)} className="p-2 border rounded text-sm w-1/2 outline-none" />
+                    <input type="number" placeholder="Weight/Bottle (kg)" value={weightPerBottle} onChange={e => setWeightPerBottle(e.target.value)} className="p-2 border rounded text-sm w-1/2 outline-none" />
+                  </div>
+                  <input type="number" placeholder="Price per Bottle ($)" value={bottlePrice} onChange={e => setBottlePrice(e.target.value)} className="p-2 border rounded text-sm w-full outline-none" />
+                  <button onClick={() => publishProduct(tx.receipt_id, tx.total_volume)} className="w-full py-2 bg-indigo-600 text-white rounded font-bold mt-2">Publish to Store</button>
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+
+        {/* ACTIVE LISTINGS WITH DROP OPTION */}
+        <h3 className="font-bold text-lg mb-3">Live Store Products (Drop Sales Option)</h3>
+        <div className="bg-white border rounded-xl overflow-hidden shadow-sm">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="bg-slate-50 text-xs uppercase text-slate-500 border-b">
+                <th className="p-3">Product</th>
+                <th className="p-3">Stock</th>
+                <th className="p-3">Price</th>
+                <th className="p-3 text-right">Management</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y">
+              {retailProducts.map(p => (
+                <tr key={p.id}>
+                  <td className="p-3 font-bold">{p.product_name}</td>
+                  <td className="p-3">{p.stock_quantity} bottles</td>
+                  <td className="p-3 font-bold text-green-600">${p.price_per_bottle.toFixed(2)}</td>
+                  <td className="p-3 text-right">
+                    <button onClick={() => dropProduct(p.id)} className="px-3 py-1 bg-red-100 text-red-700 hover:bg-red-200 rounded font-bold text-xs">Drop Sales</button>
+                  </td>
+                </tr>
+              ))}
+              {retailProducts.length === 0 && <tr><td colSpan={4} className="p-4 text-center text-slate-400">No active products.</td></tr>}
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="honeychain-ae/app/dashboard/consumer/page.tsx">
+"use client";
+
+import { useState, useEffect } from "react";
+import { createClient } from "@/lib/supabaseClient";
+import { useRouter } from "next/navigation";
+
+export default function ConsumerDashboard() {
+  const router = useRouter();
+  const supabase = createClient();
+  
+  const [products, setProducts] = useState<any[]>([]);
+  const [userEmail, setUserEmail] = useState<string>("");
+  const [traceData, setTraceData] = useState<any[] | null>(null);
+  const [activeTrace, setActiveTrace] = useState<string | null>(null);
+
+  // Checkout Modal State
+  const [checkoutProduct, setCheckoutProduct] = useState<any | null>(null);
+  const [checkoutQty, setCheckoutQty] = useState(1);
+  const [shippingAddress, setShippingAddress] = useState("");
+  const [cardNumber, setCardNumber] = useState("");
+  const [activeQr, setActiveQr] = useState<any | null>(null);
+
+  const fetchStoreData = async () => {
+    // Check user safely without forcing a redirect
+    const { data: { user } } = await supabase.auth.getUser();
+    if (user && user.email) {
+      setUserEmail(user.email);
+    } else {
+      setUserEmail("guest@consumer.com"); // Safe fallback for public scanners
+    }
+
+    const { data } = await supabase.from('retail_bottles').select('*').order('rating', { ascending: false });
+    if (data) setProducts(data);
+  };
+
+  useEffect(() => {
+    fetchStoreData();
+    
+    // 1. Check if URL has the verify parameter (and save it just in case login interrupts)
+    const params = new URLSearchParams(window.location.search);
+    let verifyReceipt = params.get('verify');
+
+    if (verifyReceipt) {
+      localStorage.setItem('pending_verify', verifyReceipt);
+    } else {
+      // 2. If URL lost it during login redirect, check localStorage memory
+      verifyReceipt = localStorage.getItem('pending_verify');
+    }
+
+    // 3. If we found a receipt ID from either place, open the timeline and clear memory
+    if (verifyReceipt) {
+      localStorage.removeItem('pending_verify');
+      loadTraceability(verifyReceipt, `Verified Batch: ${verifyReceipt}`);
+    }
+
+    const channel = supabase.channel('consumer_store')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'retail_bottles' }, fetchStoreData)
+      .subscribe();
+    return () => { supabase.removeChannel(channel); };
+  }, [supabase]);
+
+  const processPayment = async () => {
+    if (!shippingAddress || !cardNumber) return alert("Please fill in shipping and payment details.");
+    if (checkoutQty > checkoutProduct.stock_quantity) return alert("Not enough stock available.");
+
+    const totalPaid = checkoutQty * checkoutProduct.price_per_bottle;
+
+    // 1. Record purchase
+    await supabase.from('consumer_transactions').insert({
+      bottle_id: checkoutProduct.id,
+      consumer_email: userEmail,
+      quantity: checkoutQty,
+      total_paid: totalPaid
+    });
+
+    // 2. Reduce stock
+    await supabase.from('retail_bottles').update({ 
+      stock_quantity: checkoutProduct.stock_quantity - checkoutQty 
+    }).eq('id', checkoutProduct.id);
+
+    alert(`Payment of $${totalPaid.toFixed(2)} successful! Order placed to ${shippingAddress}.`);
+    setCheckoutProduct(null);
+    setCheckoutQty(1);
+    setShippingAddress("");
+    setCardNumber("");
+    fetchStoreData();
+  };
+
+  const handleRating = async (productId: string, starScore: number) => {
+    const { data: purchases } = await supabase
+      .from('consumer_transactions')
+      .select('*')
+      .eq('bottle_id', productId)
+      .eq('consumer_email', userEmail);
+
+    if (!purchases || purchases.length === 0) {
+      return alert("Access Denied: You must purchase this bottle before submitting a verified rating.");
+    }
+
+    const { error } = await supabase.from('product_reviews').insert({
+      bottle_id: productId,
+      consumer_email: userEmail,
+      rating: starScore
+    });
+
+    if (error) {
+      return alert("You have already rated this product under your username.");
+    }
+
+    const { data: allReviews } = await supabase.from('product_reviews').select('rating').eq('bottle_id', productId);
+    if (allReviews && allReviews.length > 0) {
+      const total = allReviews.reduce((sum, r) => sum + r.rating, 0);
+      const avg = total / allReviews.length;
+      await supabase.from('retail_bottles').update({ rating: avg, review_count: allReviews.length }).eq('id', productId);
+    }
+
+    alert("Verified rating submitted successfully!");
+    fetchStoreData();
+  };
+
+  const loadTraceability = async (receiptId: string, productName: string) => {
+    setActiveTrace(productName);
+    const { data } = await supabase.from('honey_lots').select('apiary_id, ai_status, ai_confidence, created_at, status').eq('receipt_id', receiptId);
+    setTraceData(data || []);
+  };
+
+  return (
+    <div className="min-h-screen bg-[#FAFAFA] p-4 md:p-8 font-sans text-slate-800">
+      <div className="max-w-6xl mx-auto">
+        
+        <div className="flex justify-between items-end border-b border-slate-300 pb-4 mb-8">
+          <div>
+            <h2 className="text-sm font-semibold text-orange-600 uppercase tracking-widest">Verified Marketplace</h2>
+            <h1 className="text-3xl font-bold text-slate-900 mt-1">Consumer Storefront</h1>
+          </div>
+          <div className="text-right">
+            <span className="text-xs text-slate-400 block">Logged in as:</span>
+            <span className="font-bold text-sm text-slate-700">{userEmail}</span>
+            <button onClick={() => supabase.auth.signOut().then(() => router.push('/login'))} className="ml-4 text-sm text-orange-700 hover:underline">Sign out</button>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {products.map(product => (
+            <div key={product.id} className="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+              <div className="h-44 bg-slate-50 flex items-center justify-between px-6 border-b border-slate-200 relative">
+                <div className="text-5xl">🍯</div>
+                {/* Scannable QR Code */}
+<div className="bg-white p-2 rounded-lg border shadow-sm text-center">
+  <img 
+  src={`https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(`${window.location.origin}/verify?receipt=${product.parent_receipt_id}`)}`} 
+  alt="QR Code" 
+  className="w-16 h-16 object-contain cursor-pointer hover:scale-105 transition-transform"
+  onClick={() => setActiveQr(product)}
+  title="Click to enlarge & scan"
+/>
+  <span className="text-[9px] font-bold text-slate-400 block mt-1">Click to Scan</span>
+</div>
+                <div className="absolute top-3 left-3 bg-white px-2 py-1 rounded-lg text-xs font-bold shadow-sm">
+                  ⭐ {product.rating.toFixed(1)} <span className="text-slate-400">({product.review_count})</span>
+                </div>
+              </div>
+
+              <div className="p-5 flex flex-col flex-1">
+                <div className="text-xs font-bold text-orange-600 uppercase mb-1">{product.company_name}</div>
+                <h3 className="font-bold text-lg mb-2">{product.product_name}</h3>
+                <p className="text-sm text-slate-500 mb-4 line-clamp-2 flex-1">{product.description || "100% Pure Traceable Honey."}</p>
+                
+                <div className="flex justify-between items-end mb-4">
+                  <div className="text-2xl font-black text-slate-800">${product.price_per_bottle.toFixed(2)}</div>
+                  <div className="text-xs font-bold text-slate-400">{product.stock_quantity > 0 ? `${product.stock_quantity} in stock` : 'SOLD OUT'}</div>
+                </div>
+
+                <div className="flex flex-col gap-2">
+                  <button onClick={() => setCheckoutProduct(product)} disabled={product.stock_quantity <= 0} className="w-full py-3 bg-orange-600 hover:bg-orange-700 text-white font-bold rounded-lg disabled:opacity-50 transition-colors">
+                    Buy Now
+                  </button>
+                  <button onClick={() => loadTraceability(product.parent_receipt_id, product.product_name)} className="w-full py-2 bg-slate-800 hover:bg-black text-white text-xs font-bold rounded-lg transition-colors flex items-center justify-center gap-2">
+                    🔍 Verify QR Trace Timeline
+                  </button>
+                  
+                  <div className="mt-2 pt-3 border-t border-slate-100 flex justify-between items-center">
+                    <span className="text-xs font-bold text-slate-500">Verified Rating:</span>
+                    <div className="flex gap-1">
+                      {[1,2,3,4,5].map(star => (
+                        <button key={star} onClick={() => handleRating(product.id, star)} className="text-slate-300 hover:text-yellow-400 text-lg transition-colors">★</button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* CHECKOUT & BILLING MODAL */}
+      {checkoutProduct && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-2xl w-full max-w-md overflow-hidden shadow-2xl relative p-6">
+            <button onClick={() => setCheckoutProduct(null)} className="absolute top-4 right-4 text-slate-400 hover:text-black font-bold">✕</button>
+            <h2 className="font-bold text-xl text-slate-800 mb-1">Secure Checkout</h2>
+            <p className="text-xs text-slate-500 mb-4">{checkoutProduct.product_name} • ${checkoutProduct.price_per_bottle.toFixed(2)} / bottle</p>
+            
+            <div className="flex flex-col gap-4 mb-6">
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">Quantity (Bottles)</label>
+                <input type="number" min="1" max={checkoutProduct.stock_quantity} value={checkoutQty} onChange={e => setCheckoutQty(parseInt(e.target.value) || 1)} className="w-full p-3 border rounded outline-none" />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">Shipping Address</label>
+                <input type="text" placeholder="123 Street Name, City" value={shippingAddress} onChange={e => setShippingAddress(e.target.value)} className="w-full p-3 border rounded outline-none" />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-600 mb-1">Payment Card Simulation</label>
+                <input type="text" placeholder="4111 2222 3333 4444" value={cardNumber} onChange={e => setCardNumber(e.target.value)} className="w-full p-3 border rounded outline-none" />
+              </div>
+
+              <div className="bg-slate-50 p-4 rounded-lg border flex justify-between items-center">
+                <span className="font-bold text-sm text-slate-600">Total Billed:</span>
+                <span className="font-black text-xl text-slate-900">${(checkoutQty * checkoutProduct.price_per_bottle).toFixed(2)}</span>
+              </div>
+            </div>
+
+            <button onClick={processPayment} className="w-full py-3 bg-green-600 hover:bg-green-700 text-white font-bold rounded-lg shadow-md transition-colors">
+              Complete Payment & Place Order
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* TRACEABILITY TIMELINE MODAL */}
+      {traceData && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-2xl w-full max-w-lg overflow-hidden shadow-2xl relative">
+            <button onClick={() => setTraceData(null)} className="absolute top-4 right-4 text-slate-400 hover:text-black font-bold">✕</button>
+            <div className="p-6 border-b border-slate-100">
+              <h2 className="font-bold text-2xl text-slate-800">Government & Supply Chain Record</h2>
+              <p className="text-sm text-orange-600 font-semibold mt-1">{activeTrace}</p>
+            </div>
+            
+            <div className="p-6 max-h-[60vh] overflow-y-auto">
+              <div className="relative border-l-2 border-slate-200 ml-3 flex flex-col gap-8 pb-4">
+                <div className="relative pl-6">
+                  <div className="absolute w-4 h-4 bg-orange-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+                  <h4 className="font-bold text-slate-800 text-sm">Retail Packaging</h4>
+                  <p className="text-xs text-slate-500 mt-1">Sealed & Published by Processor</p>
+                </div>
+                <div className="relative pl-6">
+                  <div className="absolute w-4 h-4 bg-blue-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+                  <h4 className="font-bold text-slate-800 text-sm">Government Tax & FPO Clearance</h4>
+                  <p className="text-xs text-slate-500 mt-1">Batch legally authorized, taxes settled to Ministry ledger.</p>
+                </div>
+                {traceData.map((log, idx) => (
+                  <div key={idx} className="relative pl-6">
+                    <div className="absolute w-4 h-4 bg-green-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+                    <h4 className="font-bold text-slate-800 text-sm">Apiary Source: {log.apiary_id}</h4>
+                    <p className="text-xs text-slate-500 mt-1 font-mono">{new Date(log.created_at).toLocaleString()}</p>
+                    <div className="mt-2 flex items-center gap-2">
+                      <span className={`px-2 py-1 rounded text-[10px] font-bold uppercase tracking-widest ${log.ai_status === 'Normal' ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-700'}`}>
+                        AI Health: {log.ai_status} ({log.ai_confidence})
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ENLARGED SCANNABLE QR MODAL */}
+      {activeQr && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-2xl w-full max-w-sm overflow-hidden shadow-2xl relative p-6 text-center">
+            <button onClick={() => setActiveQr(null)} className="absolute top-4 right-4 text-slate-400 hover:text-black font-bold">✕</button>
+            <h2 className="font-bold text-xl text-slate-800 mb-1">Scan Traceability QR</h2>
+            <p className="text-xs text-slate-500 mb-6">{activeQr.product_name}</p>
+            
+            <div className="bg-slate-50 p-6 rounded-xl border inline-block mb-6 shadow-inner">
+              <img 
+  src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(`${window.location.origin}/verify?receipt=${activeQr.parent_receipt_id}`)}`} 
+  alt="Large QR Code" 
+  className="w-48 h-48 mx-auto object-contain"
+/>
+            </div>
+
+            <div className="text-xs font-mono text-slate-400 mb-6">Batch ID: {activeQr.parent_receipt_id}</div>
+
+            <button 
+              onClick={() => {
+                const receiptId = activeQr.parent_receipt_id;
+                const productName = activeQr.product_name;
+                setActiveQr(null);
+                loadTraceability(receiptId, productName);
+              }} 
+              className="w-full py-3 bg-slate-900 hover:bg-black text-white font-bold rounded-lg text-sm transition-colors"
+            >
+              View Supply Chain Timeline Instead
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="honeychain-ae/app/dashboard/fpo/page.tsx">
+"use client";
+
+import { useState, useEffect } from "react";
+import { createClient } from "@/lib/supabaseClient";
+import { useRouter } from "next/navigation";
+
+export default function FPODashboard() {
+  const router = useRouter();
+  const supabase = createClient();
+  const [lots, setLots] = useState<any[]>([]);
+  const [buyerDemands, setBuyerDemands] = useState<any[]>([]);
+
+  const fetchData = async () => {
+    const { data: lts } = await supabase.from('honey_lots').select('*').in('status', ['authorized', 'payment_pending', 'sold_to_processor']);
+    if (lts) setLots(lts);
+    const { data: demands } = await supabase.from('buyer_demands').select('*').order('offered_price_per_kg', { ascending: false });
+    if (demands) setBuyerDemands(demands);
+  };
+
+  useEffect(() => {
+    fetchData();
+    const channel = supabase.channel('fpo_market')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'buyer_demands' }, fetchData)
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'honey_lots' }, fetchData)
+      .subscribe();
+    return () => { supabase.removeChannel(channel); };
+  }, [supabase]);
+
+  const availableLots = lots.filter(l => l.status === 'authorized');
+  const transactions = lots.filter(l => l.status === 'payment_pending' || l.status === 'sold_to_processor');
+  const totalCollected = availableLots.reduce((sum, lot) => sum + lot.quantity_kg, 0);
+
+  const apiaryShares = availableLots.reduce((acc, lot) => {
+    acc[lot.apiary_id] = (acc[lot.apiary_id] || 0) + lot.quantity_kg;
+    return acc;
+  }, {} as Record<string, number>);
+
+  const acceptBid = async (bid: any) => {
+    const demandQty = bid.requested_quantity_kg;
+    if (totalCollected === 0 || demandQty > totalCollected) return alert(`Not enough inventory (${totalCollected}kg available).`);
+    
+    const fpoEmail = prompt(`Enter your FPO email to send the invoice to ${bid.company_name} (${bid.contact_email}):`);
+    if (!fpoEmail) return;
+    
+    const receiptId = `RCPT-${Math.floor(Math.random() * 1000000)}`;
+    const taxRate = 0.05; 
+    
+    for (const lot of availableLots) {
+      const proportion = lot.quantity_kg / totalCollected;
+      const soldQty = parseFloat((demandQty * proportion).toFixed(2));
+      const remainQty = parseFloat((lot.quantity_kg - soldQty).toFixed(2));
+      const grossRevenue = soldQty * bid.offered_price_per_kg;
+      const netPayout = grossRevenue * (1 - taxRate);
+
+      if (soldQty > 0) {
+        await supabase.from('honey_lots').update({ 
+          quantity_kg: soldQty, status: 'payment_pending', price_per_kg: bid.offered_price_per_kg, buyer_company: bid.company_name, final_payout: netPayout, receipt_id: receiptId
+        }).eq('id', lot.id);
+
+        if (remainQty > 0) {
+          await supabase.from('honey_lots').insert({
+            apiary_id: lot.apiary_id, quantity_kg: remainQty, status: 'authorized', ai_status: lot.ai_status, ai_confidence: lot.ai_confidence
+          });
+        }
+      }
+    }
+    
+    await supabase.from('buyer_demands').delete().eq('company_name', bid.company_name);
+    alert(`Invoice sent from ${fpoEmail} to ${bid.contact_email}. Awaiting payment for Receipt ${receiptId}.`);
+    fetchData();
+  };
+
+  // Group split database rows into a single invoice based on Receipt ID
+  // Group split database rows into a single invoice, IGNORING old null data
+  const groupedTransactions = Object.values(transactions.reduce((acc: any, tx: any) => {
+    if (!tx.receipt_id) return acc; // <-- This fixes the "null" bug
+    if (!acc[tx.receipt_id]) {
+      acc[tx.receipt_id] = { receipt_id: tx.receipt_id, buyer_company: tx.buyer_company, status: tx.status, total_volume: 0, total_amount: 0, apiaries: [] };
+    }
+    acc[tx.receipt_id].total_volume += tx.quantity_kg;
+    acc[tx.receipt_id].total_amount += (tx.quantity_kg * tx.price_per_kg);
+    acc[tx.receipt_id].apiaries.push(`${tx.apiary_id}: ${tx.quantity_kg}kg`);
+    if (tx.status === 'payment_pending') acc[tx.receipt_id].status = 'payment_pending';
+    return acc;
+  }, {}));
+
+  const downloadReceipt = (txGroup: any) => {
+    const html = `
+      <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 30px; border: 1px solid #ccc; border-radius: 10px;">
+        <h2 style="color: #16a34a; margin-bottom: 0;">HoneyChain-AE Verified Receipt</h2>
+        <p style="color: #666; margin-top: 5px;">FPO Copy</p>
+        <hr style="border: 1px solid #eee; margin: 20px 0;" />
+        <p><strong>Receipt ID:</strong> ${txGroup.receipt_id}</p>
+        <p><strong>Billed To:</strong> ${txGroup.buyer_company}</p>
+        <p><strong>Status:</strong> <span style="color: ${txGroup.status === 'payment_pending' ? 'orange' : 'green'};">${txGroup.status === 'payment_pending' ? 'PAYMENT DUE' : 'PAID IN FULL'}</span></p>
+        <hr style="border: 1px solid #eee; margin: 20px 0;" />
+        <h3>Origin Sources (Traceability):</h3>
+        <ul>${txGroup.apiaries.map((a: string) => `<li>${a}</li>`).join('')}</ul>
+        <hr style="border: 1px solid #eee; margin: 20px 0;" />
+        <h3 style="margin-bottom: 5px;">Total Procured Volume: ${txGroup.total_volume} kg</h3>
+        <h2 style="margin-top: 5px; color: #111;">Total Paid: $${txGroup.total_amount.toFixed(2)}</h2>
+      </div>
+    `;
+    const blob = new Blob([html], { type: 'text/html' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `FPO_Receipt_${txGroup.receipt_id}.html`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  return (
+    <div className="min-h-screen bg-[#F0FDF4] p-4 md:p-8 font-sans text-slate-800">
+      <div className="max-w-6xl mx-auto">
+        <div className="flex justify-between items-end border-b border-green-300 pb-4 mb-8">
+          <div>
+            <h2 className="text-sm font-semibold text-green-700 uppercase tracking-widest">Aggregation Hub</h2>
+            <h1 className="text-3xl font-bold text-slate-900 mt-1">FPO Collector Board</h1>
+          </div>
+          <button onClick={() => supabase.auth.signOut().then(() => router.push('/login'))} className="text-sm text-green-700 hover:underline">Sign out</button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div className="flex flex-col gap-6">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-green-200">
+              <h3 className="text-slate-500 font-semibold mb-1">Available Inventory</h3>
+              <div className="text-5xl font-bold text-green-700 mb-2">{totalCollected} <span className="text-2xl text-slate-500">kg</span></div>
+            </div>
+            
+            <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
+              <div className="p-3 bg-slate-50 border-b border-slate-200 font-bold text-sm">Batch Contributors (Share %)</div>
+              <div className="max-h-[300px] overflow-y-auto p-4 flex flex-col gap-4">
+                {Object.entries(apiaryShares as Record<string, number>).map(([apiary, qtyVal]) => {
+                  const qty = Number(qtyVal);
+                  const pct = Math.round((qty / totalCollected) * 100) || 0;
+                  return (
+                    <div key={apiary}>
+                      <div className="flex justify-between text-sm mb-1">
+                        <span className="font-mono font-bold text-slate-700">{apiary}</span>
+                        <span className="font-bold text-green-600">{qty}kg ({pct}%)</span>
+                      </div>
+                      <div className="w-full bg-slate-100 rounded-full h-2">
+                        <div className="bg-green-500 h-2 rounded-full" style={{ width: `${pct}%` }}></div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          <div className="md:col-span-2 bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden self-start">
+            <div className="p-4 bg-green-50 border-b border-green-100 font-bold">Buyer Marketplace</div>
+            <table className="w-full text-left">
+              <thead>
+                <tr className="bg-white text-xs uppercase text-slate-500 border-b border-slate-200">
+                  <th className="p-4">Company</th>
+                  <th className="p-4">Volume Needed</th>
+                  <th className="p-4">Offered Price</th>
+                  <th className="p-4 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {buyerDemands.map(bid => (
+                  <tr key={bid.company_name} className="hover:bg-green-50">
+                    <td className="p-4 font-bold text-slate-800">{bid.company_name}</td>
+                    <td className="p-4 font-semibold text-slate-700">{bid.requested_quantity_kg} kg</td>
+                    <td className="p-4 font-bold text-green-700">${bid.offered_price_per_kg}</td>
+                    <td className="p-4 text-right">
+                      <button onClick={() => acceptBid(bid)} disabled={totalCollected === 0} className="px-4 py-2 bg-[#1A1A1A] hover:bg-black text-white rounded font-bold text-sm disabled:opacity-50">Accept & Invoice</button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 className="font-bold text-xl mb-4">Transactions & Sent Invoices</h3>
+        <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                <th className="p-4">Receipt ID</th>
+                <th className="p-4">Buyer</th>
+                <th className="p-4">Total Amount</th>
+                <th className="p-4">Status / Action</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {groupedTransactions.map((tx: any) => (
+                <tr key={tx.receipt_id}>
+                  <td className="p-4 font-mono font-bold text-slate-700">{tx.receipt_id}</td>
+                  <td className="p-4 font-bold">{tx.buyer_company}</td>
+                  <td className="p-4 font-bold text-slate-800">${tx.total_amount.toFixed(2)}</td>
+                  <td className="p-4">
+                    {tx.status === 'payment_pending' ? (
+                       <div className="flex items-center gap-3">
+                         <span className="text-sm font-bold text-amber-600">Awaiting Payment</span>
+                         <button onClick={() => downloadReceipt(tx)} className="text-xs bg-slate-200 hover:bg-slate-300 px-3 py-1 rounded font-bold cursor-pointer">📄 Invoice</button>
+                       </div>
+                    ) : (
+                      <div className="flex items-center gap-3">
+                        <span className="text-sm font-bold text-green-700">Paid</span>
+                        <button onClick={() => downloadReceipt(tx)} className="text-xs bg-green-100 text-green-800 hover:bg-green-200 px-3 py-1 rounded font-bold cursor-pointer">📄 Download</button>
+                      </div>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="honeychain-ae/app/dashboard/government/page.tsx">
+"use client";
+
+import { useState, useEffect } from "react";
+import { createClient } from "@/lib/supabaseClient";
+import { useRouter } from "next/navigation";
+
+export default function GovernmentDashboard() {
+  const router = useRouter();
+  const supabase = createClient();
+  const [activeTab, setActiveTab] = useState("pending_review");
+  const [lots, setLots] = useState<any[]>([]);
+
+  const fetchLots = async () => {
+    const { data } = await supabase.from('honey_lots').select('*').order('created_at', { ascending: false });
+    if (data) setLots(data);
+  };
+
+  useEffect(() => {
+    fetchLots();
+    const channel = supabase.channel('govt_changes')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'honey_lots' }, fetchLots)
+      .subscribe();
+    return () => { supabase.removeChannel(channel); };
+  }, [supabase]);
+
+  const updateStatus = async (id: string, newStatus: string) => {
+    await supabase.from('honey_lots').update({ status: newStatus }).eq('id', id);
+  };
+
+  const pendingLots = lots.filter(l => l.status === 'pending_review');
+  const procuredLots = lots.filter(l => l.status === 'authorized');
+  const flaggedLots = lots.filter(l => l.status === 'flagged' || l.status === 'audit_scheduled');
+  
+  // Tax Calculation Logic
+  const soldLots = lots.filter(l => l.status === 'sold_to_processor');
+  const currentMonth = new Date().getMonth();
+  const currentYear = new Date().getFullYear();
+  
+  const monthlyTax = soldLots
+    .filter(l => {
+      const date = new Date(l.created_at);
+      return date.getMonth() === currentMonth && date.getFullYear() === currentYear;
+    })
+    .reduce((sum, l) => {
+      const gross = l.quantity_kg * (l.price_per_kg || 0);
+      return sum + (gross * 0.05); // 5% Govt Tax
+    }, 0);
+
+  return (
+    <div className="min-h-screen bg-slate-50 p-4 md:p-8 font-sans text-slate-800">
+      <div className="max-w-6xl mx-auto">
+        
+        <div className="flex justify-between items-end border-b border-slate-300 pb-4 mb-8">
+          <div>
+            <h2 className="text-sm font-semibold text-blue-600 uppercase tracking-widest">Ministry of Agriculture</h2>
+            <h1 className="text-3xl font-bold text-slate-900 mt-1">Lot Authorization & Tax Board</h1>
+          </div>
+          <button onClick={() => supabase.auth.signOut().then(() => router.push('/login'))} className="text-sm text-blue-700 hover:underline">Sign out</button>
+        </div>
+
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Pending Review</div>
+            <div className="text-2xl font-bold">{pendingLots.length}</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Authorized</div>
+            <div className="text-2xl font-bold text-green-600">{procuredLots.length}</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div className="text-sm text-slate-500 mb-1">Flagged / Audit</div>
+            <div className="text-2xl font-bold text-red-600">{flaggedLots.length}</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl shadow-sm border border-blue-200 bg-blue-50/50">
+            <div className="text-sm text-blue-700 font-semibold mb-1">Monthly Tax Revenue</div>
+            <div className="text-2xl font-bold text-blue-900">${monthlyTax.toFixed(2)}</div>
+          </div>
+        </div>
+
+        <div className="flex gap-4 mb-4 border-b border-slate-200 pb-2">
+          <button onClick={() => setActiveTab("pending_review")} className={`font-bold pb-2 ${activeTab === "pending_review" ? "text-blue-600 border-b-2 border-blue-600" : "text-slate-500"}`}>Awaiting Authorization</button>
+          <button onClick={() => setActiveTab("authorized")} className={`font-bold pb-2 ${activeTab === "authorized" ? "text-green-600 border-b-2 border-green-600" : "text-slate-500"}`}>Procured & Tested</button>
+          <button onClick={() => setActiveTab("flagged")} className={`font-bold pb-2 ${activeTab === "flagged" ? "text-red-600 border-b-2 border-red-600" : "text-slate-500"}`}>Flagged</button>
+          <button onClick={() => setActiveTab("tax_ledger")} className={`font-bold pb-2 ${activeTab === "tax_ledger" ? "text-blue-600 border-b-2 border-blue-600" : "text-slate-500"}`}>Tax Ledger</button>
+        </div>
+
+        <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden min-h-[300px]">
+          <table className="w-full text-left border-collapse">
+            <thead>
+              {activeTab === "tax_ledger" ? (
+                <tr className="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                  <th className="p-4">Receipt / Trace ID</th>
+                  <th className="p-4">Buyer Company</th>
+                  <th className="p-4">Gross Sale</th>
+                  <th className="p-4 text-right">Tax Collected (5%)</th>
+                </tr>
+              ) : (
+                <tr className="bg-slate-50 text-xs uppercase text-slate-500 border-b border-slate-200">
+                  <th className="p-4">Lot ID / Source</th>
+                  <th className="p-4">Quantity</th>
+                  <th className="p-4">AI Evidence</th>
+                  <th className="p-4 text-right">Action</th>
+                </tr>
+              )}
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              
+              {/* NORMAL WORKFLOW TABS */}
+              {activeTab !== "tax_ledger" && lots.filter(l => l.status === activeTab || (activeTab === 'flagged' && l.status === 'audit_scheduled')).map(lot => (
+                <tr key={lot.id} className="hover:bg-slate-50">
+                  <td className="p-4">
+                    <div className="font-mono font-bold text-sm">{lot.id.split('-')[0]}...</div>
+                    <div className="text-xs text-slate-500">{lot.apiary_id}</div>
+                  </td>
+                  <td className="p-4 font-bold">{lot.quantity_kg} kg</td>
+                  <td className="p-4">
+                    <span className={`px-2 py-1 rounded text-xs font-bold uppercase ${lot.ai_status === 'Normal' ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}`}>
+                      {lot.ai_status} ({lot.ai_confidence})
+                    </span>
+                  </td>
+                  <td className="p-4 text-right flex justify-end gap-2">
+                    {activeTab === 'pending_review' && (
+                      <>
+                        <button onClick={() => updateStatus(lot.id, 'flagged')} className="px-4 py-2 bg-slate-100 hover:bg-red-100 text-red-700 rounded font-semibold text-sm transition-colors">Flag</button>
+                        <button onClick={() => updateStatus(lot.id, 'authorized')} className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded font-semibold text-sm transition-colors">Proceed Verification</button>
+                      </>
+                    )}
+                    {activeTab === 'authorized' && <span className="text-sm font-semibold text-green-700">Cleared for FPO</span>}
+                    {activeTab === 'flagged' && lot.status === 'flagged' && (
+                      <div className="flex gap-2 justify-end">
+                        <button onClick={() => updateStatus(lot.id, 'dropped')} className="px-4 py-2 bg-red-100 hover:bg-red-200 text-red-700 rounded font-semibold text-sm transition-colors">Drop</button>
+                        <button onClick={() => updateStatus(lot.id, 'authorized')} className="px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded font-semibold text-sm transition-colors">Proceed Verification</button>
+                      </div>
+                    )}
+                    {activeTab === 'flagged' && lot.status === 'audit_scheduled' && (
+                       <span className="text-sm font-semibold text-amber-600">Audit Pending</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+
+              {/* TAX LEDGER TAB */}
+              {activeTab === "tax_ledger" && soldLots.map(lot => {
+                const grossSale = lot.quantity_kg * (lot.price_per_kg || 0);
+                const taxCut = grossSale * 0.05;
+                return (
+                  <tr key={lot.id} className="hover:bg-blue-50/50">
+                    <td className="p-4">
+                      <div className="font-mono font-bold text-slate-800">{lot.receipt_id || "N/A"}</div>
+                      <div className="text-xs text-slate-500">Apiary: {lot.apiary_id}</div>
+                    </td>
+                    <td className="p-4 font-bold">{lot.buyer_company || "Unknown"}</td>
+                    <td className="p-4 font-semibold text-slate-600">${grossSale.toFixed(2)}</td>
+                    <td className="p-4 text-right font-bold text-blue-700">+ ${taxCut.toFixed(2)}</td>
+                  </tr>
+                );
+              })}
+              
+              {activeTab === "tax_ledger" && soldLots.length === 0 && (
+                <tr><td colSpan={4} className="p-8 text-center text-slate-400">No completed tax records yet.</td></tr>
+              )}
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="honeychain-ae/app/layout.tsx">
+import type { Metadata, Viewport } from "next";
+import { Fraunces, Inter, IBM_Plex_Mono } from "next/font/google";
+import "./globals.css";
+
+const display = Fraunces({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-display",
+});
+
+const body = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-body",
+});
+
+const mono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono",
+});
+
+export const metadata: Metadata = {
+  title: "HoneyChain-AE",
+  description:
+    "Adaptive Evidence Assurance for smart beekeeping and trusted honey commerce.",
+  manifest: "/manifest.json",
+  icons: {
+    icon: "/logo.svg",
+    shortcut: "/logo.svg",
+    apple: "/logo.svg",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#D97706",
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body
+        className={`${display.variable} ${body.variable} ${mono.variable} font-body bg-parchment text-comb-950`}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}
+</file>
+
+<file path="honeychain-ae/lib/supabaseClient.ts">
+import { createBrowserClient } from "@supabase/ssr";
+
+export function createClient() {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
+  const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+  
+  return createBrowserClient(supabaseUrl, supabaseAnonKey);
+}
+</file>
+
+<file path="honeychain-ae/supabase/schema.sql">
+-- ============================================================
+-- HoneyChain-AE — starter schema
+-- Run this once in: Supabase dashboard -> SQL Editor -> New query
+-- ============================================================
+
+-- 1. Roles -----------------------------------------------------
+create type public.user_role as enum (
+  'beekeeper',
+  'fpo_collector',
+  'buyer_processor',
+  'government',
+  'consumer'
+);
+
+-- 2. Profiles ----------------------------------------------------
+-- One row per auth user, holding which role they get in the app.
+-- Created automatically by the trigger below whenever someone signs up.
+create table public.profiles (
+  id uuid primary key references auth.users (id) on delete cascade,
+  full_name text,
+  role public.user_role not null default 'consumer',
+  organization text, -- e.g. FPO name, buyer company, hive apiary id
+  created_at timestamptz not null default now()
+);
+
+alter table public.profiles enable row level security;
+
+create policy "Users can read their own profile"
+  on public.profiles for select
+  using (auth.uid() = id);
+
+create policy "Users can update their own profile"
+  on public.profiles for update
+  using (auth.uid() = id);
+
+-- Auto-create a profile row on signup. Role defaults to 'consumer';
+-- change it afterwards from the Supabase table editor while testing,
+-- or build an admin screen for it later.
+create function public.handle_new_user()
+returns trigger as $$
+begin
+  insert into public.profiles (id, full_name)
+  values (new.id, new.raw_user_meta_data ->> 'full_name');
+  return new;
+end;
+$$ language plpgsql security definer;
+
+create trigger on_auth_user_created
+  after insert on auth.users
+  for each row execute procedure public.handle_new_user();
+
+-- 3. Domain tables (stubs matching the HoneyChain-AE evidence model) ---
+-- These are intentionally minimal so the dashboards have real data to
+-- read/write against. Extend freely as the schema in the design doc
+-- (HarvestTrust-Lite, Claim Engine, TAAC, etc.) gets implemented.
+
+create table public.hive_evidence (
+  id uuid primary key default gen_random_uuid(),
+  apiary_id text not null,
+  beekeeper_id uuid references public.profiles (id),
+  temperature_c numeric,
+  humidity_pct numeric,
+  acoustic_risk_score numeric, -- 0-1, output of the ML disease-risk model
+  sensor_ok boolean not null default true,
+  recorded_at timestamptz not null default now()
+);
+
+create table public.harvest_events (
+  id uuid primary key default gen_random_uuid(),
+  apiary_id text not null,
+  container_id text not null,
+  measured_mass_kg numeric not null,
+  operator_id uuid references public.profiles (id),
+  fpo_collector_id uuid references public.profiles (id),
+  recorded_at timestamptz not null default now()
+);
+
+create table public.claims (
+  id uuid primary key default gen_random_uuid(),
+  harvest_event_id uuid references public.harvest_events (id),
+  claim_type text not null, -- e.g. 'origin', 'purity', 'no-blend'
+  status text not null default 'pending', -- pending | supported | rejected
+  evidence_summary text,
+  reviewed_by uuid references public.profiles (id), -- buyer/government reviewer
+  created_at timestamptz not null default now()
+);
+
+alter table public.hive_evidence enable row level security;
+alter table public.harvest_events enable row level security;
+alter table public.claims enable row level security;
+
+-- Simple starting policies: any signed-in user can read; only the
+-- owning beekeeper/collector can write their own rows. Tighten these
+-- per-role once the real access rules are finalized.
+create policy "Signed-in users can read hive evidence"
+  on public.hive_evidence for select
+  using (auth.role() = 'authenticated');
+
+create policy "Beekeepers manage their own hive evidence"
+  on public.hive_evidence for insert
+  with check (auth.uid() = beekeeper_id);
+
+create policy "Signed-in users can read harvest events"
+  on public.harvest_events for select
+  using (auth.role() = 'authenticated');
+
+create policy "Signed-in users can read claims"
+  on public.claims for select
+  using (auth.role() = 'authenticated');
+
+-- Create Apiaries Table
+CREATE TABLE apiaries (
+    id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
+    beekeeper_id UUID REFERENCES auth.users(id) ON DELETE CASCADE,
+    cluster_name TEXT NOT NULL,
+    gps_lat DOUBLE PRECISION,
+    gps_lng DOUBLE PRECISION,
+    total_colonies INT DEFAULT 0,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+-- Create AI Evidence Table (Supports AI Risk Engine & Confidence Gating)
+CREATE TABLE hive_evidence (
+    id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
+    apiary_id UUID REFERENCES apiaries(id) ON DELETE CASCADE,
+    evidence_type TEXT NOT NULL CHECK (evidence_type IN ('acoustic', 'visual')),
+    confidence_score DOUBLE PRECISION NOT NULL,
+    risk_status TEXT NOT NULL CHECK (risk_status IN ('Normal', 'Inspect', 'Sample')),
+    raw_data_cid TEXT, -- IPFS CID for the audio/image file if stored off-chain
+    analyzed_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+-- Create Harvest Trust Table (Stable measured mass & identity binding)
+CREATE TABLE harvest_events (
+    id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
+    apiary_id UUID REFERENCES apiaries(id),
+    operator_id UUID REFERENCES auth.users(id),
+    container_id TEXT NOT NULL UNIQUE,
+    measured_mass_kg DOUBLE PRECISION NOT NULL,
+    evidence_id UUID REFERENCES hive_evidence(id), -- Links harvest to prior health check
+    timestamp TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+</file>
+
+<file path="honeychain-ae/middleware.ts">
+import { createServerClient } from "@supabase/ssr";
+import { NextResponse, type NextRequest } from "next/server";
+
+// Keeps the Supabase session cookie fresh on every request, and bounces
+// signed-out users away from /dashboard/* back to /login.
+// Per-role access (beekeeper can't open /dashboard/government, etc.) is
+// enforced again inside <RoleGuard> — this middleware only checks
+// "logged in or not", since it can't cheaply read the profiles table.
+export async function middleware(request: NextRequest) {
+  let response = NextResponse.next({ request: { headers: request.headers } });
+
+  const supabase = createServerClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
+    {
+      // Inside honeychain-ae/middleware.ts
+
+// honeychain-ae/middleware.ts
+
+cookies: {
+  get(name: string) {
+    return request.cookies.get(name)?.value;
+  },
+  set(name: string, value: string, options: Record<string, any>) {
+    response.cookies.set({ name, value, ...options });
+  },
+  remove(name: string, options: Record<string, any>) {
+    response.cookies.set({ name, value: '', ...options });
+  },
+},
+    }
+  );
+
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  const isDashboardRoute = request.nextUrl.pathname.startsWith("/dashboard");
+
+  if (isDashboardRoute && !user) {
+    const loginUrl = new URL("/login", request.url);
+    loginUrl.searchParams.set("redirectedFrom", request.nextUrl.pathname);
+    return NextResponse.redirect(loginUrl);
+  }
+
+  return response;
+}
+
+export const config = {
+  matcher: ["/dashboard/:path*"],
+};
+</file>
+
+<file path="honeychain-ae/next-env.d.ts">
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
+
+// NOTE: This file should not be edited
+// see https://nextjs.org/docs/app/building-your-application/configuring/typescript for more information.
+</file>
+
+<file path=".gitignore">
+node_modules
+.next
+out
+.env
+.env.local
+.vercel
+*.log
+.DS_Store
+backend/datasets/
+backend/models/
+</file>
+
+<file path="README.md">
+# HoneyChain-AE 🍯🛡️
+
+> *"Claims should never outrun the evidence behind them."*
+
+HoneyChain-AE is a software-first traceability platform built for beekeepers, FPOs, and consumers. It combines **IoT hive telemetry**, **Edge AI** for hive health diagnostics, **immutable lot verification**, and a consumer-facing QR interface to deliver transparent, end-to-end honey supply chain assurance.
+
+---
+
+## 🚀 Key Innovations & IoT Integration
+
+* **IoT Hive Monitoring:** Directly ingests hive telemetry (`temperature_c`, `humidity_pct`, and device health `sensor_ok`) via REST/MQTT endpoints to ensure physical harvesting conditions match the digital claims.
+* **Acoustic Edge AI:** Utilizes smartphone-as-IoT or basic edge microphones to capture hive acoustics, processing the audio to generate a 0-1 `acoustic_risk_score` for early disease and swarming detection.
+* **Digital Scale Binding:** Automates harvest event logging by capturing `measured_mass_kg` directly from digital scales, binding it to the specific `container_id` and `apiary_id`.
+* **DAG Fractional Lineage:** Handles complex honey blending tracking, maintaining transparent genealogy from multiple apiaries to final packaged lots.
+* **Gasless Transactions & ZK-Proofs:** Leverages Biconomy on Polygon L2 for frictionless blockchain logging while utilizing Zero-Knowledge proofs to preserve beekeeper location privacy.
+
+---
+
+## 🏗️ Architecture Stack
+
+* **Frontend / PWA (Next.js App Router):** Powers consumer-facing interfaces, role-based portals, and SSR authentication via Supabase.
+* **Backend / Claim Engine (FastAPI):** Handles IoT sensor data ingestion, executes the acoustic ML risk model, and processes evidence claims.
+* **Database & Auth (Supabase):** PostgreSQL with strict Row-Level Security (RLS) enforcing data access across stakeholders.
+* **Smart Contracts (Polygon L2):** Decentralized, tamper-proof ledger for verifiable supply chain claims.
+
+---
+
+## 👁️ Five Views Into the Same Ledger
+
+HoneyChain-AE features role-based dashboards tailored for every stakeholder in the supply chain:
+
+* **Beekeeper:** Real-time IoT sensor readings, confidence-gated disease-risk alerts, and harvest logging.
+* **FPO / Collector:** Measured-mass intake, blend genealogy, and evidence-backed sourcing.
+* **Buyer / Processor:** Eligible/ineligible state tracking per lot with explicit missing evidence indicators.
+* **Government:** Ecosystem-level oversight complementing existing regulatory portals.
+* **Consumer (HoneyPass):** Simple story view paired with an optional technical evidence layer.
+
+---
+
+## 📄 License
+
+Built for hackathon innovation under open standards.
+</file>
+
+<file path="honeychain-ae/app/verify/page.tsx">
+"use client";
+
+import { useState, useEffect, Suspense } from "react";
+import { createClient } from "@/lib/supabaseClient";
+import { useSearchParams } from "next/navigation";
+
+function VerifyContent() {
+  const supabase = createClient();
+  const searchParams = useSearchParams();
+  const receiptId = searchParams.get("receipt");
+
+  const [productInfo, setProductInfo] = useState<any>(null);
+  const [traceData, setTraceData] = useState<any[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchPublicData = async () => {
+      if (!receiptId) {
+        setLoading(false);
+        return;
+      }
+
+      // 1. Fetch retail product details linked to this receipt
+      const { data: product } = await supabase
+        .from('retail_bottles')
+        .select('*')
+        .eq('parent_receipt_id', receiptId)
+        .single();
+      
+      if (product) setProductInfo(product);
+
+      // 2. Fetch the supply chain timeline
+      const { data: lots } = await supabase
+        .from('honey_lots')
+        .select('*')
+        .eq('receipt_id', receiptId);
+      
+      if (lots) setTraceData(lots);
+      setLoading(false);
+    };
+
+    fetchPublicData();
+  }, [receiptId, supabase]);
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-slate-50 flex items-center justify-center font-sans text-slate-600">
+        <p className="animate-pulse">Loading Verified Supply Chain Record...</p>
+      </div>
+    );
+  }
+
+  if (!receiptId || (!productInfo && traceData.length === 0)) {
+    return (
+      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4 font-sans text-center">
+        <h1 className="text-2xl font-bold text-slate-800 mb-2">Invalid or Expired QR Code</h1>
+        <p className="text-sm text-slate-500">This batch record could not be found on the HoneyChain ledger.</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-[#FAFAFA] py-8 px-4 font-sans text-slate-800">
+      <div className="max-w-xl mx-auto bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        
+        {/* Header */}
+        <div className="bg-gradient-to-r from-amber-500 to-orange-600 p-6 text-white text-center">
+          <span className="text-xs uppercase tracking-widest font-bold bg-white/20 px-3 py-1 rounded-full">
+            Government Verified & Immutable
+          </span>
+          <h1 className="text-2xl font-black mt-3">{productInfo?.product_name || "Pure Traceable Honey"}</h1>
+          <p className="text-sm text-amber-100 mt-1">Bottled & Distributed by {productInfo?.company_name || "Verified Processor"}</p>
+        </div>
+
+        {productInfo?.description && (
+          <div className="p-4 bg-amber-50/50 border-b border-amber-100 text-xs text-amber-900 text-center font-medium">
+            "{productInfo.description}"
+          </div>
+        )}
+
+        {/* Timeline Section */}
+        <div className="p-6">
+          <h2 className="font-bold text-lg text-slate-800 mb-6 flex items-center gap-2">
+            <span>🛡️</span> Complete Supply Chain Journey
+          </h2>
+
+          <div className="relative border-l-2 border-slate-200 ml-3 flex flex-col gap-8 pb-4">
+            
+            {/* Step 1: Retail Packaging */}
+            <div className="relative pl-6">
+              <div className="absolute w-4 h-4 bg-orange-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+              <h4 className="font-bold text-slate-800 text-sm">Retail Packaging</h4>
+              <p className="text-xs text-slate-500 mt-1">Sealed & published for public retail consumption.</p>
+            </div>
+
+            {/* Step 2: Government & FPO Verification */}
+            <div className="relative pl-6">
+              <div className="absolute w-4 h-4 bg-blue-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+              <h4 className="font-bold text-slate-800 text-sm">Government Tax & FPO Clearance</h4>
+              <p className="text-xs text-slate-500 mt-1">Batch legally authorized. 5% state tax automatically deducted & logged into Ministry ledger.</p>
+            </div>
+
+            {/* Step 3: Beekeepers & AI Health Checks */}
+            {traceData.map((log, idx) => (
+              <div key={idx} className="relative pl-6">
+                <div className="absolute w-4 h-4 bg-green-500 rounded-full -left-[9px] top-1 border-2 border-white shadow-sm"></div>
+                <h4 className="font-bold text-slate-800 text-sm">Apiary Source: {log.apiary_id}</h4>
+                <p className="text-xs text-slate-500 mt-1 font-mono">Harvested on: {new Date(log.created_at).toLocaleString()}</p>
+                <div className="mt-2 inline-block">
+                  <span className={`px-2.5 py-1 rounded text-[10px] font-bold uppercase tracking-wider ${log.ai_status === 'Normal' ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-700'}`}>
+                    AI Health Verification: {log.ai_status} ({log.ai_confidence})
+                  </span>
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+
+        {/* Footer */}
+        <div className="p-4 bg-slate-50 border-t border-slate-100 text-center text-xs text-slate-400 font-mono">
+          Batch Trace ID: {receiptId} • Powered by HoneyChain-AE
+        </div>
+
+      </div>
+    </div>
+  );
+}
+
+export default function PublicVerifyPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen bg-slate-50 flex items-center justify-center font-sans text-slate-600">
+        <p className="animate-pulse">Loading Verification Page...</p>
+      </div>
+    }>
+      <VerifyContent />
+    </Suspense>
+  );
+}
+</file>
+
+<file path="middleware.ts">
+import { createServerClient } from "@supabase/ssr";
+import { NextResponse, type NextRequest } from "next/server";
+
+// Keeps the Supabase session cookie fresh on every request, and bounces
+// signed-out users away from /dashboard/* back to /login.
+// Per-role access (beekeeper can't open /dashboard/government, etc.) is
+// enforced again inside <RoleGuard> — this middleware only checks
+// "logged in or not", since it can't cheaply read the profiles table.
+export async function middleware(request: NextRequest) {
+  let response = NextResponse.next({ request: { headers: request.headers } });
+
+  const supabase = createServerClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
+    {
+      // Inside honeychain-ae/middleware.ts
+
+// honeychain-ae/middleware.ts
+
+cookies: {
+  get(name: string) {
+    return request.cookies.get(name)?.value;
+  },
+  set(name: string, value: string, options: Record<string, any>) {
+    response.cookies.set({ name, value, ...options });
+  },
+  remove(name: string, options: Record<string, any>) {
+    response.cookies.set({ name, value: '', ...options });
+  },
+},
+    }
+  );
+
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  const isDashboardRoute = request.nextUrl.pathname.startsWith("/dashboard");
+
+  if (isDashboardRoute && !user) {
+    const loginUrl = new URL("/login", request.url);
+    loginUrl.searchParams.set("redirectedFrom", request.nextUrl.pathname);
+    return NextResponse.redirect(loginUrl);
+  }
+
+  return response;
+}
+
+export const config = {
+  matcher: ["/dashboard/:path*"],
+};
+</file>
+
+<file path="honeychain-ae/app/dashboard/beekeeper/page.tsx">
+"use client";
+
+import { useState, useEffect, useRef } from "react";
+import { useRouter } from "next/navigation";
+import { createClient } from "@/lib/supabaseClient";
+
+export default function BeekeeperDashboard() {
+  const router = useRouter();
+  const supabase = createClient();
+  
+  const [apiaryId, setApiaryId] = useState("APIARY-001");
+  const [harvestQty, setHarvestQty] = useState("");
+  const [isLogging, setIsLogging] = useState(false);
+  const [isRecording, setIsRecording] = useState(false);
+  const [analyzing, setAnalyzing] = useState(false);
+  const [result, setResult] = useState<any>(null);
+  const [history, setHistory] = useState<any[]>([]);
+
+  const fetchHistory = async () => {
+    const { data: { user } } = await supabase.auth.getUser();
+    if (user && user.email) {
+      const verifiedName = user.email.split('@')[0].toUpperCase();
+      setApiaryId(verifiedName); // Locks the ID to the authenticated email
+      
+      const { data } = await supabase.from('honey_lots')
+        .select('*')
+        .eq('apiary_id', verifiedName)
+        .order('created_at', { ascending: false });
+      if (data) setHistory(data);
+    }
+  };
+
+  useEffect(() => {
+    fetchHistory();
+    const channel = supabase.channel('beekeeper_changes')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'honey_lots' }, fetchHistory)
+      .subscribe();
+    return () => { supabase.removeChannel(channel); };
+  }, [supabase]);
+
+  const handleSignOut = async () => {
+    await supabase.auth.signOut();
+    router.push("/login");
+  };
+
+  const handleLogHarvest = async () => {
+    if (!harvestQty || !apiaryId) return alert("Please enter Apiary ID and quantity.");
+    setIsLogging(true);
+    
+    await supabase.from('honey_lots').insert({ 
+      apiary_id: apiaryId,
+      quantity_kg: parseFloat(harvestQty), 
+      status: 'pending_review',
+      ai_status: result ? result.risk_status : 'Unverified',
+      ai_confidence: result ? `${(result.confidence_score * 100).toFixed(1)}%` : 'N/A'
+    });
+    setHarvestQty("");
+    setResult(null);
+    setIsLogging(false);
+  };
+
+  const handleClearLogs = async () => {
+    if(!confirm("Clear all completed and dropped logs?")) return;
+    await supabase.from('honey_lots').delete().in('status', ['sold_to_processor', 'dropped']);
+    fetchHistory();
+  };
+
+  const downloadBeekeeperReceipt = (lot: any) => {
+    const html = `
+      <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 30px; border: 1px solid #ccc; border-radius: 10px;">
+        <h2 style="color: #d97706; margin-bottom: 0;">HoneyChain-AE Verified Payout</h2>
+        <p style="color: #666; margin-top: 5px;">Beekeeper Copy • ${lot.apiary_id}</p>
+        <hr style="border: 1px solid #eee; margin: 20px 0;" />
+        <p><strong>Receipt ID:</strong> ${lot.receipt_id}</p>
+        <p><strong>Procured By:</strong> ${lot.buyer_company}</p>
+        <p><strong>Status:</strong> <span style="color: green;">PAID IN FULL</span></p>
+        <hr style="border: 1px solid #eee; margin: 20px 0;" />
+        <h3 style="margin-bottom: 5px;">Your Contribution: ${lot.quantity_kg} kg</h3>
+        <p style="color: #666; font-size: 14px;">5% Government Tax has been automatically deducted.</p>
+        <h2 style="margin-top: 10px; color: #111;">Net Payout Deposited: $${lot.final_payout.toFixed(2)}</h2>
+      </div>
+    `;
+    const blob = new Blob([html], { type: 'text/html' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Beekeeper_Payout_${lot.receipt_id}.html`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  // --- KEEP YOUR EXISTING AI FUNCTIONS BELOW THIS LINE ---
+  
+  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
+  const audioChunksRef = useRef<Blob[]>([]);
+
+  // 1. Audio Capture (DSP Anomaly Detection)
+  const startAudioScan = async () => {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const mediaRecorder = new MediaRecorder(stream);
+      mediaRecorderRef.current = mediaRecorder;
+      audioChunksRef.current = [];
+
+      mediaRecorder.ondataavailable = (event) => {
+        if (event.data.size > 0) audioChunksRef.current.push(event.data);
+      };
+
+      mediaRecorder.onstop = async () => {
+        const audioBlob = new Blob(audioChunksRef.current, { type: 'audio/webm' });
+        await uploadForAnalysis(audioBlob, "analyze-audio", "audio.webm");
+        stream.getTracks().forEach(track => track.stop()); // Kill mic
+      };
+
+      mediaRecorder.start();
+      setIsRecording(true);
+      
+      // Enforce 10-second scan window
+      setTimeout(() => {
+        if (mediaRecorder.state === "recording") {
+          mediaRecorder.stop();
+          setIsRecording(false);
+        }
+      }, 10000);
+      
+    } catch (err) {
+      alert("Microphone access denied or unavailable.");
+    }
+  };
+
+  // 2. Image Capture (Disease Identification)
+  const handleImageCapture = async (event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (file) {
+      uploadForAnalysis(file, "/api/analyze-image", file.name);
+    }
+  };
+
+  // 3. API Transport layer
+ const uploadForAnalysis = async (fileBlob: Blob, endpoint: string, filename: string) => {
+  setAnalyzing(true);
+  const formData = new FormData();
+  formData.append("file", fileBlob, filename);
+  try {
+    const base = process.env.NEXT_PUBLIC_API_URL || "https://honeychain-ai-engine.onrender.com";
+    
+    // Automatically guarantee the correct path structure
+    const cleanEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
+    const apiRoute = cleanEndpoint.startsWith('/api/') ? cleanEndpoint : `/api${cleanEndpoint}`;
+
+    const res = await fetch(`${base}${apiRoute}`, {
+      method: "POST",
+      body: formData
+    });
+
+    const data = await res.json();
+    setResult(data);
+  } catch (error) {
+    alert("Failed to process AI Diagnostics.");
+  } finally {
+    setAnalyzing(false);
+  }
+};
+
+return (
+    <div className="min-h-screen bg-[#FDFBF7] p-4 md:p-8 font-sans text-slate-800">
+      <div className="max-w-7xl mx-auto">
+        
+        <div className="flex justify-between items-end border-b border-slate-300 pb-4 mb-8">
+          <div>
+            <h2 className="text-sm font-semibold text-slate-500 uppercase tracking-widest">HoneyChain-AE</h2>
+            <h1 className="text-4xl font-bold italic text-slate-900 mt-1">Hive evidence</h1>
+          </div>
+          <button onClick={handleSignOut} className="text-sm text-amber-700 hover:underline">Sign out</button>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div className="flex flex-col gap-8">
+            <div>
+              <label className="block text-sm font-semibold text-slate-700 mb-2">Log New Harvest</label>
+              <div className="flex gap-4 items-center">
+                <input 
+  type="text" 
+  value={apiaryId} 
+  readOnly 
+  className="px-4 py-3 border bg-slate-100 text-slate-500 rounded shadow-sm w-32 outline-none cursor-not-allowed font-bold" 
+/>
+                <input type="number" placeholder="Quantity (kg)" value={harvestQty} onChange={(e) => setHarvestQty(e.target.value)} className="px-4 py-3 border bg-white rounded shadow-sm w-40 outline-none" />
+                <button onClick={handleLogHarvest} disabled={isLogging} className="bg-[#1A1A1A] hover:bg-black text-white px-6 py-3 rounded font-semibold disabled:opacity-70">
+                  {isLogging ? "Logging..." : "Log Harvest"}
+                </button>
+              </div>
+            </div>
+
+            <div className="p-6 bg-white rounded-xl shadow-sm border border-amber-200">
+              <h2 className="text-xl font-bold text-amber-900 mb-4">AI Field Diagnostics</h2>
+              <div className="flex gap-4 mb-6">
+                <button onClick={startAudioScan} disabled={analyzing} className="flex-1 py-4 bg-amber-600 hover:bg-amber-700 text-white rounded-lg font-bold">🎙️ Acoustic Check</button>
+                <div className="relative flex-1">
+  <input 
+    type="file" 
+    accept="image/*" 
+    capture="environment" 
+    onChange={handleImageCapture} 
+    disabled={analyzing} 
+    className="absolute inset-0 opacity-0 cursor-pointer z-10" 
+  />
+  <button className="w-full h-full py-4 bg-amber-50 text-amber-900 border-2 border-amber-300 rounded-lg font-bold">
+    📷 Open Camera / Scan
+  </button>
+</div>
+              </div>
+              
+              {/* Fixed-height container restores your UI styling safely */}
+              <div className="min-h-[160px] flex flex-col justify-center">
+                {result && !analyzing && (
+                  <div className="p-5 bg-slate-50 rounded-lg border border-slate-200">
+                    <div className="flex justify-between items-center mb-3">
+                      <span className="font-bold">Diagnosis:</span>
+                      <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${result.risk_status === 'Normal' ? 'bg-green-200 text-green-800' : 'bg-red-200 text-red-800'}`}>
+                        {result.risk_status}
+                      </span>
+                    </div>
+                    <p className="text-sm text-slate-600 mb-2">{result.detail}</p>
+                    <div className="text-xs font-mono text-slate-500">Confidence: {(result.confidence_score * 100).toFixed(1)}%</div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-col h-full max-h-[750px]">
+            <div className="flex justify-between items-center mb-4">
+              <h3 className="text-lg font-bold text-slate-800">Evidence History & Revenue</h3>
+              <button onClick={handleClearLogs} className="text-xs text-red-600 hover:underline font-bold">Clear Completed/Dropped</button>
+            </div>
+            
+            <div className="bg-white border border-slate-300 rounded shadow-sm flex flex-col flex-1 overflow-hidden">
+              <div className="overflow-y-auto">
+                {history.map((lot: any) => (
+                  <div key={lot.id} className="flex justify-between items-center p-4 border-b border-slate-200 hover:bg-slate-50">
+                    <div>
+                      {/* Safely handle potential null statuses with optional chaining (?.) */}
+                      <div className="font-mono font-bold text-slate-800">{lot.apiary_id} <span className="text-xs text-blue-600 ml-2 uppercase">[{lot.status?.replace(/_/g, ' ')}]</span></div>
+                      <div className="text-xs text-slate-500 font-mono mt-1">{new Date(lot.created_at).toLocaleString()} • {lot.quantity_kg}kg</div>
+                      
+                      {/* State 1: Invoice Sent, Awaiting Buyer Payment */}
+                      {lot.status === 'payment_pending' && (
+                        <div className="flex items-center gap-3 mt-2">
+                          <div className="text-sm font-bold text-amber-600">Pending Payout: ${lot.final_payout?.toFixed(2)} (Awaiting Buyer)</div>
+                        </div>
+                      )}
+
+                      {/* State 2: Fully Paid & Receipt Generated */}
+                      {/* State 2: Fully Paid & Receipt Generated */}
+                      {lot.status === 'sold_to_processor' && (
+                        <div className="flex items-center gap-3 mt-2">
+                          <div className="text-sm font-bold text-green-700">Payout Cleared: ${lot.final_payout?.toFixed(2)} (95% Share)</div>
+                          <button onClick={() => downloadBeekeeperReceipt(lot)} className="text-xs bg-slate-200 hover:bg-slate-300 px-2 py-1 rounded font-bold cursor-pointer">📄 Receipt {lot.receipt_id}</button>
+                        </div>
+                      )}
+                    </div>
+                    <div className="text-right">
+                      <span className={`px-3 py-1 border rounded text-xs font-bold uppercase ${lot.ai_status === 'Normal' ? 'bg-green-100 text-green-700 border-green-200' : 'bg-red-100 text-red-700 border-red-200'}`}>
+                        {lot.ai_status}
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+</files>
