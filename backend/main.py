@@ -1,21 +1,18 @@
+import ctypes
 import gc
 import io
 import os
+import sys
 
 # Prevent numba/llvmlite from allocating LLVM JIT buffers inside Render's 512 MiB limit
 os.environ["NUMBA_DISABLE_JIT"] = "1"
 os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-import librosa
 import numpy as np
 from PIL import Image
-import torch
-from torchvision import models, transforms
-
-torch.set_num_threads(1)
-torch.set_num_interop_threads(1)
 
 app = FastAPI()
 
@@ -27,33 +24,55 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# --- Load the Trained Visual Disease Model ---
-try:
-    disease_model = models.resnet18(weights=None)
-    num_ftrs = disease_model.fc.in_features
-    disease_model.fc = torch.nn.Linear(num_ftrs, 2)
-    state_dict = torch.load("models/bee_disease_model.pth", map_location=torch.device("cpu"))
-    disease_model.load_state_dict(state_dict)
-    del state_dict
-    disease_model.eval()
-    gc.collect()
-except Exception as e:
-    print(f"Warning: Could not load disease model: {e}")
-    disease_model = None
+_disease_model = None
+_img_transform = None
 
-# Define image formatting required by ResNet18
-img_transform = transforms.Compose([
-    transforms.Resize(256),
-    transforms.CenterCrop(224),
-    transforms.ToTensor(),
-    transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
-])
+
+def trim_memory():
+    gc.collect()
+    if sys.platform.startswith("linux"):
+        try:
+            ctypes.CDLL("libc.so.6").malloc_trim(0)
+        except Exception:
+            pass
+
+
+def get_visual_pipeline():
+    global _disease_model, _img_transform
+    if _disease_model is None:
+        import torch
+        from torchvision import models, transforms
+
+        torch.set_num_threads(1)
+        torch.set_num_interop_threads(1)
+
+        model = models.resnet18(weights=None)
+        model.fc = torch.nn.Linear(model.fc.in_features, 2)
+        state_dict = torch.load("models/bee_disease_model.pth", map_location="cpu")
+        model.load_state_dict(state_dict)
+        del state_dict
+        model.eval()
+
+        _disease_model = model
+        _img_transform = transforms.Compose([
+            transforms.Resize(256),
+            transforms.CenterCrop(224),
+            transforms.ToTensor(),
+            transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
+        ])
+        trim_memory()
+    return _disease_model, _img_transform
+
+
+@app.get("/")
+def health_check():
+    return {"status": "HoneyChain-AE Claim & Diagnostic Engine Online"}
 
 
 @app.post("/api/analyze-image")
 async def analyze_image(file: UploadFile = File(...)):
     """
-    Visual Disease Classification using the trained CNN.
+    Visual Disease Classification using the trained ResNet-18 CNN.
     """
     filename = (file.filename or "").lower()
     content_type = file.content_type or ""
@@ -62,10 +81,10 @@ async def analyze_image(file: UploadFile = File(...)):
     if not is_image:
         raise HTTPException(status_code=400, detail="Invalid file type. Must be an image.")
 
-    if disease_model is None:
-        raise HTTPException(status_code=500, detail="AI Risk Engine model not loaded.")
-
     try:
+        import torch
+
+        disease_model, img_transform = get_visual_pipeline()
         image_bytes = await file.read()
         image = Image.open(io.BytesIO(image_bytes)).convert("RGB")
         input_batch = img_transform(image).unsqueeze(0)
@@ -77,7 +96,7 @@ async def analyze_image(file: UploadFile = File(...)):
         healthy_prob = probabilities[0].item()
         diseased_prob = probabilities[1].item()
         del image_bytes, image, input_batch, output
-        gc.collect()
+        trim_memory()
 
         # Confidence Gating Logic
         if diseased_prob > 0.85:
@@ -113,6 +132,8 @@ async def analyze_audio(file: UploadFile = File(...)):
         raise HTTPException(status_code=400, detail="Invalid audio format")
 
     try:
+        import librosa
+
         audio_bytes = await file.read()
         y, sr = librosa.load(io.BytesIO(audio_bytes), sr=22050)
 
@@ -121,7 +142,7 @@ async def analyze_audio(file: UploadFile = File(...)):
         mean_mfccs = np.mean(mfccs, axis=1)
         distress_signal_strength = float(np.abs(mean_mfccs[2] - mean_mfccs[1]))
         del audio_bytes, y, mfccs
-        gc.collect()
+        trim_memory()
 
         # Confidence Gating Logic
         if distress_signal_strength > 20.0:
