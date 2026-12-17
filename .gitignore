@@ -8,3 +8,12 @@ out
 .DS_Store
 backend/datasets/
 backend/models/
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+screenshots_for_rahul/
+repomix-output.xml
+experiments/experiment2_old_oom_backup.csv
+
+experiments/experiment2_latency.csv

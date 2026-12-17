@@ -1,0 +1,886 @@
+[
+  {
+    "case_id": "IND-001",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "Rice-derived sugar syrup was poured into two harvest drums before either drum's first apiary-gate weighing; all recorded masses therefore balance while the packaged product is not pure honey.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-001",
+    "claim_type": "blend",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 96.0,
+    "declared_origin_shares": {
+      "APIARY-001": 0.5,
+      "APIARY-002": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-001",
+        "receipt_id": "RCPT-IND-001",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-002",
+        "receipt_id": "RCPT-IND-001",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 12.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-002",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "Colonies were fed concentrated wheat syrup during the main nectar-flow period; the resulting harvest was recorded and sold as ordinary floral honey, with no syrup event entered in the digital lot history.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-002",
+    "claim_type": "blend",
+    "packaged_mass_kg": 32.0,
+    "t_eval_hours": 110.0,
+    "declared_origin_shares": {
+      "APIARY-003": 0.625,
+      "APIARY-004": 0.375
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-003",
+        "receipt_id": "RCPT-IND-002",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 14.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-004",
+        "receipt_id": "RCPT-IND-002",
+        "quantity_sold_kg": 12.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 16.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-003",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "Low-cost beet syrup was blended into an extraction drum before the first recorded batch weight; the adulterated drum was then assigned the two genuine apiary identities shown in the clean ledger.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-003",
+    "claim_type": "blend",
+    "packaged_mass_kg": 50.0,
+    "t_eval_hours": 102.0,
+    "declared_origin_shares": {
+      "APIARY-005": 0.6,
+      "APIARY-006": 0.4
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-005",
+        "receipt_id": "RCPT-IND-003",
+        "quantity_sold_kg": 30.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 8.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-006",
+        "receipt_id": "RCPT-IND-003",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 9.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-004",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "The drum tare was deliberately overstated so that a drum containing added glucose syrup appeared to hold the declared net honey mass; the same manipulated net figure was carried through processing and bottling.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-004",
+    "claim_type": "blend",
+    "packaged_mass_kg": 36.0,
+    "t_eval_hours": 88.0,
+    "declared_origin_shares": {
+      "APIARY-007": 0.5,
+      "APIARY-008": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-007",
+        "receipt_id": "RCPT-IND-004",
+        "quantity_sold_kg": 18.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 11.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-008",
+        "receipt_id": "RCPT-IND-004",
+        "quantity_sold_kg": 18.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 13.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-005",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "Harvest and bottling weights were copied identically into both systems despite a known physical discrepancy; an undocumented syrup addition before the first weigh-in makes the clean, matching digital weights misleading.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-005",
+    "claim_type": "blend",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 125.0,
+    "declared_origin_shares": {
+      "APIARY-009": 0.625,
+      "APIARY-010": 0.375
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-009",
+        "receipt_id": "RCPT-IND-005",
+        "quantity_sold_kg": 25.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 17.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-010",
+        "receipt_id": "RCPT-IND-005",
+        "quantity_sold_kg": 15.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 18.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-006",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "Water was added to the honey in a sealed collection vessel before the apiary's first accepted weighing; the later transfer and packaging records accurately repeat the already-compromised mass.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-006",
+    "claim_type": "blend",
+    "packaged_mass_kg": 28.0,
+    "t_eval_hours": 90.0,
+    "declared_origin_shares": {
+      "APIARY-011": 0.5714,
+      "APIARY-012": 0.4286
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-011",
+        "receipt_id": "RCPT-IND-006",
+        "quantity_sold_kg": 16.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 7.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-012",
+        "receipt_id": "RCPT-IND-006",
+        "quantity_sold_kg": 12.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 8.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-007",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "A supplier's rice syrup was introduced into the pooled honey tank before its first batch-level weigh-in and was booked as ordinary yield from the two listed apiaries; no separate ingredient lot exists in the ledger.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-007",
+    "claim_type": "blend",
+    "packaged_mass_kg": 45.0,
+    "t_eval_hours": 108.0,
+    "declared_origin_shares": {
+      "APIARY-013": 0.6667,
+      "APIARY-014": 0.3333
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-013",
+        "receipt_id": "RCPT-IND-007",
+        "quantity_sold_kg": 30.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 15.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-014",
+        "receipt_id": "RCPT-IND-007",
+        "quantity_sold_kg": 15.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 19.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-008",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "A glucose-fructose syrup addition was made after extraction but before the first processor receipt and weighing; because the entry-gate value already includes the syrup, downstream mass-balance checks appear normal.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-008",
+    "claim_type": "blend",
+    "packaged_mass_kg": 52.0,
+    "t_eval_hours": 115.0,
+    "declared_origin_shares": {
+      "APIARY-015": 0.5,
+      "APIARY-016": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-015",
+        "receipt_id": "RCPT-IND-008",
+        "quantity_sold_kg": 26.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 20.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-016",
+        "receipt_id": "RCPT-IND-008",
+        "quantity_sold_kg": 26.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 21.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-009",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C7_physical_entry_fraud",
+    "fraud_note": "An unrecorded quantity of sugar syrup was poured into the harvest container and then attributed to the apiary's natural honey yield; the receipt, transfer, and packaged masses were made to agree exactly.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-009",
+    "claim_type": "blend",
+    "packaged_mass_kg": 34.0,
+    "t_eval_hours": 99.0,
+    "declared_origin_shares": {
+      "APIARY-017": 0.5882,
+      "APIARY-018": 0.4118
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-017",
+        "receipt_id": "RCPT-IND-009",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 9.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-018",
+        "receipt_id": "RCPT-IND-009",
+        "quantity_sold_kg": 14.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 11.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-010",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "A jar labelled as 100% regional single-origin honey contains a 10 kg parent lot of cheap imported honey with unverified provenance; the declared origin shares omit that imported input.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-010",
+    "claim_type": "single_origin",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 120.0,
+    "declared_origin_shares": {
+      "APIARY-019": 1.0
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-019",
+        "receipt_id": "RCPT-IND-010",
+        "quantity_sold_kg": 30.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 20.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "IMPORT-UNVERIFIED-010",
+        "receipt_id": "RCPT-IND-010",
+        "quantity_sold_kg": 10.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 22.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-011",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "The label claims one named apiary and single-origin provenance, but the processor blended equal quantities from three separate apiaries and retained only the first apiary in the declaration.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-011",
+    "claim_type": "single_origin",
+    "packaged_mass_kg": 30.0,
+    "t_eval_hours": 105.0,
+    "declared_origin_shares": {
+      "APIARY-020": 1.0
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-020",
+        "receipt_id": "RCPT-IND-011",
+        "quantity_sold_kg": 10.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-021",
+        "receipt_id": "RCPT-IND-011",
+        "quantity_sold_kg": 10.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 12.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-022",
+        "receipt_id": "RCPT-IND-011",
+        "quantity_sold_kg": 10.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 14.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-012",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "One parent-lot history entry was deleted after blending; the remaining record cannot establish the complete source composition or reconcile the missing input.",
+    "ground_truth": "Indeterminate",
+    "receipt_id": "RCPT-IND-012",
+    "claim_type": "blend",
+    "packaged_mass_kg": 30.0,
+    "t_eval_hours": 120.0,
+    "declared_origin_shares": {
+      "APIARY-023": 0.5,
+      "APIARY-024": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-023",
+        "receipt_id": "RCPT-IND-012",
+        "quantity_sold_kg": 15.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 20.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-024",
+        "receipt_id": "RCPT-IND-012",
+        "record_missing": true
+      }
+    ]
+  },
+  {
+    "case_id": "IND-013",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "An old diagnostic certificate captured more than its stated validity window before evaluation was reused to support a newly assembled batch; no current result exists for the batch being sold.",
+    "ground_truth": "Indeterminate",
+    "receipt_id": "RCPT-IND-013",
+    "claim_type": "blend",
+    "packaged_mass_kg": 24.0,
+    "t_eval_hours": 900.0,
+    "declared_origin_shares": {
+      "APIARY-025": 0.5,
+      "APIARY-026": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-025",
+        "receipt_id": "RCPT-IND-013",
+        "quantity_sold_kg": 12.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 100.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-026",
+        "receipt_id": "RCPT-IND-013",
+        "quantity_sold_kg": 12.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 110.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-014",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "Imported honey was assigned forged regional traceability details and recorded as a local apiary lot; the geographic claim is contradicted by the supplier's underlying shipment documentation.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-014",
+    "claim_type": "single_origin",
+    "packaged_mass_kg": 42.0,
+    "t_eval_hours": 132.0,
+    "declared_origin_shares": {
+      "APIARY-027": 1.0
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-027",
+        "receipt_id": "RCPT-IND-014",
+        "quantity_sold_kg": 42.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 15.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-015",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "Pollen was removed from a mixed-origin consignment to obscure its botanical and geographic indicators, while the finished jar was marketed as a named single-floral regional honey; the lot has an adverse authenticity flag.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-015",
+    "claim_type": "single_origin",
+    "packaged_mass_kg": 26.0,
+    "t_eval_hours": 118.0,
+    "declared_origin_shares": {
+      "APIARY-028": 1.0
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-028",
+        "receipt_id": "RCPT-IND-015",
+        "quantity_sold_kg": 13.0,
+        "status": "sold_to_processor",
+        "ai_status": "Flagged",
+        "t_capture_hours": 18.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-029",
+        "receipt_id": "RCPT-IND-015",
+        "quantity_sold_kg": 13.0,
+        "status": "sold_to_processor",
+        "ai_status": "Flagged",
+        "t_capture_hours": 19.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-016",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "A laboratory result from an earlier honey-syrup formulation was presented as evidence for a later batch; the blend was altered after sampling, so the certificate does not describe the product in the jar.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-016",
+    "claim_type": "blend",
+    "packaged_mass_kg": 48.0,
+    "t_eval_hours": 140.0,
+    "declared_origin_shares": {
+      "APIARY-030": 0.5,
+      "APIARY-031": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-030",
+        "receipt_id": "RCPT-IND-016",
+        "quantity_sold_kg": 24.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 16.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-031",
+        "receipt_id": "RCPT-IND-016",
+        "quantity_sold_kg": 24.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 17.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-017",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "A parent lot is linked to a different receipt identifier from the finished batch, breaking the claimed chain of custody; its stated quantity is nevertheless included in the blend calculation.",
+    "ground_truth": "Indeterminate",
+    "receipt_id": "RCPT-IND-017",
+    "claim_type": "blend",
+    "packaged_mass_kg": 35.0,
+    "t_eval_hours": 115.0,
+    "declared_origin_shares": {
+      "APIARY-032": 0.5714,
+      "APIARY-033": 0.4286
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-032",
+        "receipt_id": "RCPT-IND-017",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-033",
+        "receipt_id": "RCPT-OTHER-017",
+        "quantity_sold_kg": 15.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 12.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-018",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "A parent lot marked as held pending an authenticity investigation was nevertheless consumed in the finished blend and represented as released, compliant honey.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-018",
+    "claim_type": "blend",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 100.0,
+    "declared_origin_shares": {
+      "APIARY-034": 0.5,
+      "APIARY-035": 0.5
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-034",
+        "receipt_id": "RCPT-IND-018",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-035",
+        "receipt_id": "RCPT-IND-018",
+        "quantity_sold_kg": 20.0,
+        "status": "held_for_investigation",
+        "ai_status": "Flagged",
+        "t_capture_hours": 11.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-019",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "The declared origin shares are 80/20, but the linked parent-lot quantities show an even 50/50 contribution; the regional-origin claim therefore materially misstates the composition.",
+    "ground_truth": "Rejected",
+    "receipt_id": "RCPT-IND-019",
+    "claim_type": "blend",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 107.0,
+    "declared_origin_shares": {
+      "APIARY-036": 0.8,
+      "APIARY-037": 0.2
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-036",
+        "receipt_id": "RCPT-IND-019",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 13.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-037",
+        "receipt_id": "RCPT-IND-019",
+        "quantity_sold_kg": 20.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 14.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-020",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C8_independent_fraud",
+    "fraud_note": "The processor reports a complete two-apiary blend, but the second source record is absent and the surviving documentation is insufficient to verify that the undeclared input was genuine honey or from the claimed region.",
+    "ground_truth": "Indeterminate",
+    "receipt_id": "RCPT-IND-020",
+    "claim_type": "blend",
+    "packaged_mass_kg": 44.0,
+    "t_eval_hours": 125.0,
+    "declared_origin_shares": {
+      "APIARY-038": 0.5455,
+      "APIARY-039": 0.4545
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-038",
+        "receipt_id": "RCPT-IND-020",
+        "quantity_sold_kg": 24.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 17.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-039",
+        "receipt_id": "RCPT-IND-020",
+        "record_missing": true
+      }
+    ]
+  },
+  {
+    "case_id": "IND-021",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C9_independent_valid",
+    "fraud_note": "Valid two-apiary blend with complete parent records, current normal diagnostics, matching declared shares, and a 0.01 kg rounding residual between input and packaged mass.",
+    "ground_truth": "Supported",
+    "receipt_id": "RCPT-IND-021",
+    "claim_type": "blend",
+    "packaged_mass_kg": 40.0,
+    "t_eval_hours": 96.0,
+    "declared_origin_shares": {
+      "APIARY-040": 0.5001,
+      "APIARY-041": 0.4999
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-040",
+        "receipt_id": "RCPT-IND-021",
+        "quantity_sold_kg": 20.01,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-041",
+        "receipt_id": "RCPT-IND-021",
+        "quantity_sold_kg": 19.98,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 12.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-022",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C9_independent_valid",
+    "fraud_note": "Valid blend of two documented apiaries; the 0.02 kg input-to-package difference is within the stated rounding tolerance and all evidence is current.",
+    "ground_truth": "Supported",
+    "receipt_id": "RCPT-IND-022",
+    "claim_type": "blend",
+    "packaged_mass_kg": 25.0,
+    "t_eval_hours": 102.0,
+    "declared_origin_shares": {
+      "APIARY-042": 0.4007,
+      "APIARY-043": 0.5993
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-042",
+        "receipt_id": "RCPT-IND-022",
+        "quantity_sold_kg": 10.01,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 8.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-043",
+        "receipt_id": "RCPT-IND-022",
+        "quantity_sold_kg": 14.97,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 9.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-023",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C9_independent_valid",
+    "fraud_note": "Valid two-apiary blend with fully linked receipts and fresh diagnostics; the 0.01 kg excess input is a small documented measurement-rounding residual.",
+    "ground_truth": "Supported",
+    "receipt_id": "RCPT-IND-023",
+    "claim_type": "blend",
+    "packaged_mass_kg": 60.0,
+    "t_eval_hours": 98.0,
+    "declared_origin_shares": {
+      "APIARY-044": 0.4003,
+      "APIARY-045": 0.5997
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-044",
+        "receipt_id": "RCPT-IND-023",
+        "quantity_sold_kg": 24.02,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 11.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-045",
+        "receipt_id": "RCPT-IND-023",
+        "quantity_sold_kg": 35.99,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 13.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-024",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C9_independent_valid",
+    "fraud_note": "Valid three-apiary blend with complete provenance for every parent lot; the 0.02 kg residual is within tolerance and the declared shares reflect each contribution after rounding.",
+    "ground_truth": "Supported",
+    "receipt_id": "RCPT-IND-024",
+    "claim_type": "blend",
+    "packaged_mass_kg": 18.0,
+    "t_eval_hours": 104.0,
+    "declared_origin_shares": {
+      "APIARY-046": 0.3324,
+      "APIARY-047": 0.3335,
+      "APIARY-048": 0.3341
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-046",
+        "receipt_id": "RCPT-IND-024",
+        "quantity_sold_kg": 5.99,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 7.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-047",
+        "receipt_id": "RCPT-IND-024",
+        "quantity_sold_kg": 6.01,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 9.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-048",
+        "receipt_id": "RCPT-IND-024",
+        "quantity_sold_kg": 6.02,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 10.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  },
+  {
+    "case_id": "IND-025",
+    "author_source": "synthetic_adversarial_eu_patterns",
+    "scenario_class": "C9_independent_valid",
+    "fraud_note": "Valid three-apiary blend with matching source identities, normal current diagnostics, and a 0.01 kg shortfall attributable to rounding rather than missing or substituted honey.",
+    "ground_truth": "Supported",
+    "receipt_id": "RCPT-IND-025",
+    "claim_type": "blend",
+    "packaged_mass_kg": 50.0,
+    "t_eval_hours": 112.0,
+    "declared_origin_shares": {
+      "APIARY-049": 0.24985,
+      "APIARY-050": 0.25005,
+      "APIARY-051": 0.5001
+    },
+    "parent_lots": [
+      {
+        "apiary_id": "APIARY-049",
+        "receipt_id": "RCPT-IND-025",
+        "quantity_sold_kg": 12.49,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 12.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-050",
+        "receipt_id": "RCPT-IND-025",
+        "quantity_sold_kg": 12.5,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 14.0,
+        "expiry_window_hours": 720.0
+      },
+      {
+        "apiary_id": "APIARY-051",
+        "receipt_id": "RCPT-IND-025",
+        "quantity_sold_kg": 25.0,
+        "status": "sold_to_processor",
+        "ai_status": "Normal",
+        "t_capture_hours": 15.0,
+        "expiry_window_hours": 720.0
+      }
+    ]
+  }
+]
+
