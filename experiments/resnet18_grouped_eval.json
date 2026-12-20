@@ -1,0 +1,145 @@
+[
+  {
+    "split_name": "location_holdout_fold1_test_30607",
+    "train_n": 3056,
+    "train_healthy": 2319,
+    "train_diseased": 737,
+    "test_n": 2116,
+    "test_healthy": 1065,
+    "test_diseased": 1051,
+    "accuracy_pct": 37.62,
+    "precision_diseased": 0.0346,
+    "recall_diseased": 0.0095,
+    "specificity_healthy": 0.738,
+    "f1_diseased": 0.0149,
+    "macro_f1": 0.2792,
+    "confusion_matrix_TN_FP_FN_TP": [
+      [
+        786,
+        279
+      ],
+      [
+        1041,
+        10
+      ]
+    ],
+    "triage_gates": {
+      "Normal": 1827,
+      "Sample": 216,
+      "Inspect": 73
+    },
+    "test_zips": [
+      "30607",
+      "3431",
+      "50315"
+    ],
+    "train_zips": [
+      "70115",
+      "77511",
+      "95070",
+      "95124"
+    ],
+    "test_locations": [
+      "Athens, GA, USA",
+      "Athens, Georgia, USA",
+      "Des Moines, IA, USA",
+      "Keene, NH, USA"
+    ],
+    "train_locations": [
+      "Alvin, TX, USA",
+      "New Orleans, LA, USA",
+      "San Jose, CA, USA",
+      "Saratoga, CA, USA"
+    ]
+  },
+  {
+    "split_name": "location_holdout_fold2_test_77511",
+    "train_n": 2265,
+    "train_healthy": 1214,
+    "train_diseased": 1051,
+    "test_n": 2907,
+    "test_healthy": 2170,
+    "test_diseased": 737,
+    "accuracy_pct": 41.69,
+    "precision_diseased": 0.166,
+    "recall_diseased": 0.3229,
+    "specificity_healthy": 0.4488,
+    "f1_diseased": 0.2193,
+    "macro_f1": 0.377,
+    "confusion_matrix_TN_FP_FN_TP": [
+      [
+        974,
+        1196
+      ],
+      [
+        499,
+        238
+      ]
+    ],
+    "triage_gates": {
+      "Normal": 1473,
+      "Sample": 505,
+      "Inspect": 929
+    },
+    "test_zips": [
+      "70115",
+      "77511",
+      "95070"
+    ],
+    "train_zips": [
+      "30607",
+      "3431",
+      "50315",
+      "95124"
+    ],
+    "test_locations": [
+      "Alvin, TX, USA",
+      "New Orleans, LA, USA",
+      "Saratoga, CA, USA"
+    ],
+    "train_locations": [
+      "Athens, GA, USA",
+      "Athens, Georgia, USA",
+      "Des Moines, IA, USA",
+      "Keene, NH, USA",
+      "San Jose, CA, USA"
+    ]
+  },
+  {
+    "split_name": "session_holdout_80_20",
+    "train_n": 4118,
+    "train_healthy": 2763,
+    "train_diseased": 1355,
+    "test_n": 1054,
+    "test_healthy": 621,
+    "test_diseased": 433,
+    "accuracy_pct": 45.64,
+    "precision_diseased": 0.3871,
+    "recall_diseased": 0.5543,
+    "specificity_healthy": 0.3881,
+    "f1_diseased": 0.4558,
+    "macro_f1": 0.4564,
+    "confusion_matrix_TN_FP_FN_TP": [
+      [
+        241,
+        380
+      ],
+      [
+        193,
+        240
+      ]
+    ],
+    "triage_gates": {
+      "Normal": 434,
+      "Sample": 357,
+      "Inspect": 263
+    },
+    "test_sessions": [
+      "Alvin, TX, USA | 8/17/18",
+      "Des Moines, IA, USA | 8/21/18",
+      "San Jose, CA, USA | 8/20/18"
+    ],
+    "train_session_count": 16,
+    "test_session_count": 3
+  }
+]
